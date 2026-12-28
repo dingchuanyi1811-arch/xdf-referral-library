@@ -1,82 +1,1616 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>新东方之家内推素材库</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f7f4;color:#20352b;font:15px/1.7 -apple-system,BlinkMacSystemFont,'Microsoft YaHei',sans-serif}header{background:white;border-bottom:1px solid #e2e9e2;padding:16px 5%;font-weight:700;color:#087b48}main{max-width:1100px;margin:auto;padding:24px 18px} .hero{background:#075c3c;color:white;border-radius:24px;padding:36px;position:relative;overflow:hidden}.hero:after{content:'✳';position:absolute;right:20px;top:-70px;font-size:230px;color:#ffffff12;pointer-events:none}h1{font-size:clamp(27px,5vw,44px);line-height:1.25;margin:12px 0}h2{font-size:22px;margin:28px 0 12px}p{margin:8px 0}small{opacity:.8}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}button,input{font:inherit}button{cursor:pointer;border:0;border-radius:9px;padding:9px 15px;background:#e9f1eb;color:#145c3b}button.active,.copy{background:#087b48;color:white}input{width:100%;padding:13px;border:1px solid #dce5dc;border-radius:12px;background:white;margin-top:22px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}.card{background:white;border:1px solid #e1e8e1;border-radius:18px;overflow:hidden}.cover{height:170px;background:#e8f2e9;display:flex;align-items:center;justify-content:center;font-size:65px}.cover.poster-cover{height:320px}.cover.poster-cover img{object-fit:contain;object-position:center}.cover img{width:100%;height:100%;object-fit:cover;object-position:center 28%}.content{padding:20px}.tag{font-size:12px;color:#087b48;font-weight:bold}.body{white-space:pre-wrap;color:#43554b;font-size:14px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;align-items:center}.actions small{flex-basis:100%;color:#94512c}.actions a{font-size:14px}.actions .copy{font-size:14px;padding:8px 10px}a{color:#087b48}footer{padding:25px 0;color:#687b70;font-size:13px}.guide{background:#eaf2e9;padding:20px;border-radius:16px}#toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:#183d2b;color:white;padding:10px 20px;border-radius:20px;display:none}</style><style>#accessGate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at top right,#c6e9d4,transparent 55%),#f1f6f2}#accessGate[hidden],#siteContent[hidden]{display:none!important}.gateCard{width:min(100%,420px);background:white;border:1px solid #dce9df;border-radius:24px;padding:32px;box-shadow:0 16px 64px #075c3c15}.gateMark{background:#075c3c;color:white;border-radius:14px;padding:12px 16px;display:inline-block;font-weight:700}.gateCard h1{font-size:28px;color:#075c3c;margin:22px 0 10px}.gateCard p{color:#687b70}.gateCard label{display:block;font-weight:600;margin-top:24px}.gateCard input{margin:8px 0 12px}.gateCard button{width:100%;background:#087b48;color:white;padding:13px;font-weight:700}.gateCard button:disabled{opacity:.6}.gateError{min-height:25px;color:#a53030;font-size:13px;margin-top:8px}.gateFoot{font-size:12px;margin-top:22px;color:#687b70}.siteLock{float:right;font-size:12px;padding:5px 10px}</style></head><body><section id="accessGate"><form class="gateCard" id="accessForm"><span class="gateMark">新东方之家 · 南京中心</span><h1>内推素材库</h1><p>请输入访问密码，解锁每日发帖灵感。</p><label for="accessPassword">访问密码</label><input id="accessPassword" type="password" autocomplete="current-password" placeholder="请输入密码" required><button type="submit" id="accessSubmit">进入素材库</button><div class="gateError" id="accessError" role="alert"></div><noscript>请启用 JavaScript 以使用访问界面。</noscript><div class="gateFoot">南京中心 · 内推专项 | 仅供授权人员参考</div></form></section><div id="siteContent" hidden><header><button class="siteLock" id="siteLock" type="button">退出访问</button>新东方之家 · 南京中心 <small> / 内推专项</small></header><main><section class="hero"><small>CONTENT LIBRARY / 分享灵感</small><h1>新东方之家内推素材库</h1><p>分享一点日常，让更多同事认识你。</p><small>选素材 · 复制文案 · 分享生活</small></section><input id="search" placeholder="搜索素材、考研、生活日常…" aria-label="搜索素材"><div class="filters" id="filters"></div><h2 id="heading">每日推荐</h2><div class="grid" id="grid"></div><h2>发帖小贴士</h2><div class="guide">生活内容优先，业务内容自然融入。建议结合自己的真实经历修改文案，使用本人拍摄或获授权的图片。AI搜索结果会变化，不代表平台官方背书。内部素材对外分享前请确认授权。请勿上传未获授权的学生、教师肖像或内部敏感信息。</div><footer>新东方之家内推素材库 · 南京中心<br>素材示例仅供内部发帖参考 · 非新东方之家官方平台</footer></main></div><div id="toast" role="status">已复制文案</div><script>
-const items=[
-{"cat":"职场成长","poster":true,"featured":true,"special":true,"label":"四六级寒假班","title":"老学员放寒假啦，英语学习也别忘了新东方！📚","body":"四级打基础、六级冲高分，南京新东方寒假班招生中！\n\n欢迎各位老师转发朋友圈，有需求的老学员推荐给我，成功报名还有红包拿～🧧","parentTitle":"孩子上大学后的第一个寒假，英语怎么安排？📚","parentBody":"准备四级、冲刺六级，寒假正是集中提升英语的好机会！\n\n南京新东方四六级寒假班招生中，想了解孩子适合什么班型的家长，可以私聊我哦～💚","momentTitle":"🎧 听力还在想上一题，下一题已经读完了？","momentBody":"南京新东方四六级寒假班来啦！\n四级打基础，六级冲高分，欢迎私聊了解课程安排～💚","pics":["cet-winter-class-1225.png"],"picLabels":["海报"],"thumb":"cet-winter-class-1225.preview.webp"},
-{"cat":"职场成长","poster":true,"featured":true,"special":true,"label":"考研复试调剂早鸟优惠","title":"初试结束一周啦，复试推荐正当时！🎓","body":"复试、调剂早鸟优惠最高立省2000元，12月31日截止！\n\n各位老师身边有考研的老学员，欢迎推荐给我，24小时内反馈，成功报名享推荐奖励！🧧","parentTitle":"考研初试结束，家长们可以提前了解复试和调剂啦！🎓","parentBody":"趁着等待成绩的这段时间，提前做好准备，出分后也能更加从容。\n\n🔥 新东方复试调剂早鸟优惠最高立省2000元，12月31日截止，有需要的家长欢迎私聊咨询～","momentTitle":"🔥 27考研复试、调剂早鸟优惠倒计时！","momentBody":"复试尊享定制班立省600元，普通院校调剂服务立省2000元！\n\n⏰ 12月31日截止，私聊我了解详情～","until":"2027-01-01T00:00:00+08:00","tip":"复试尊享定制班省600元，普通院校调剂省2000元。优惠至2026年12月31日。","pics":["graduate-earlybird-campus-1225.png"],"picLabels":["海报"],"thumb":"graduate-earlybird-campus-1225.preview.webp"},
-{"cat":"职场成长","poster":true,"featured":true,"special":true,"label":"老学员推荐红包","internal":true,"title":"🧧 年底了，给各位老师送波红包！","body":"以前教过的学生，现在是不是都上大学啦？\n\n四六级、考研、专转本，有学习需求的老学员欢迎推荐给我！\n\n你来推荐，我来跟进，24小时内反馈，成功报名还有红包拿！","until":"2027-01-01T00:00:00+08:00","pics":["referral-red-packet-1225.png"],"picLabels":["海报"],"thumb":"referral-red-packet-1225.preview.webp"},
-{"cat":"职场成长","poster":true,"featured":true,"special":false,"label":"圣诞门门过","title":"🎄 圣诞怎么过？当然是门门过！","body":"给正在图书馆复习的老学员送个「过」字！老师们也可以发到朋友圈，祝大家四六级顺利过级，期末门门高分，考研成功上岸～","parentTitle":"🎄 今年的圣诞礼物，送孩子一个「过」字！","parentBody":"期末周快到了，祝孩子们复习过的都能考到，考到的都会写！也祝各位家长圣诞快乐～💚","until":"2026-12-26T00:00:00+08:00","pics":["christmas-finals-1225.png"],"picLabels":["海报"],"thumb":"christmas-finals-1225.preview.webp"},
-{"cat":"职场成长","poster":true,"featured":true,"special":false,"label":"期末周四格漫画","channel":"新东方之家","title":"复习前还想冲奖学金，翻了两页就想问：“老师，重点能不能再划小点？”😂","body":"各位老师，当年是哪门课让你一晚上学完了一学期？","pics":["finals-comic-1226.jpg"],"picLabels":["海报"],"thumb":"finals-comic-1226.preview.webp"},
-{"cat":"职场成长","poster":true,"featured":true,"special":false,"label":"大学总评怎么算","channel":"家长群","title":"期末考了90分，总评怎么才84分？🤔","body":"假如平时成绩占四成、期末占六成，平时拿了75分，算下来正好84分。每门课的占比可能不同，提醒孩子翻翻课程大纲，心里就有数啦～","pics":["finals-grade-1226.jpg"],"picLabels":["海报"],"thumb":"finals-grade-1226.preview.webp"},
-{"cat":"职场成长","poster":true,"featured":true,"special":true,"label":"老学员推荐校园回忆版","internal":true,"title":"2026年最后一个周末，翻翻朋友圈，当年还在问你高考题的学生，是不是已经在挑考研院校了？💚","body":"老学员想咨询四六级、考研或专转本，欢迎推荐给我。南京中心24小时内反馈，成功报名有推荐红包🧧","until":"2026-12-28T00:00:00+08:00","pics":["referral-alumni-1227.jpg"],"picLabels":["海报"],"thumb":"referral-alumni-1227.preview.webp"},
-{"cat":"职场成长","poster":true,"featured":true,"special":false,"label":"复试准备清单","channel":"家长群","title":"考研初试结束一周啦，想准备复试的同学，可以先查查目标院校往年考什么。","body":"孩子还在大一的，也可以趁期末把做过的课程项目存好，以后写简历就有素材了。想聊聊复试准备，欢迎私聊💚","until":"2026-12-28T00:00:00+08:00","pics":["graduate-checklist-1227.jpg"],"picLabels":["海报"],"thumb":"graduate-checklist-1227.preview.webp"},
-{"cat":"职场成长","special":true,"featured":true,"poster":true,"title":"大学生的寒假，怎么安排？❄️","body":"以前教过的学生，有人正忙着第一次期末考，有人已经在挑考研院校了。\n\n给大一到大四各列了两件小事，老师们可以转发朋友圈。老学员想聊四六级、考研规划，也欢迎介绍给我～","parentTitle":"寒假快到了，孩子最想做哪件事？","parentBody":"大一的孩子可以翻翻期末成绩单，挑一门想补的课。打算考研的，可以先看看心仪的学校考哪几科。\n\n这张图按年级列了建议，挑一两件适合孩子的就好。想一起商量寒假计划，欢迎私聊💚","momentTitle":"大学生的寒假，怎么安排？❄️","momentBody":"想过四级、选考研院校，还是准备第一份实习简历？大一到大四的寒假小清单整理好了，选一两件想做的，剩下的时间好好放假～","pics":["winter-plan-1225.jpg"]},
-{"cat":"职场成长","special":true,"featured":true,"poster":true,"title":"🎓 27考研复试、调剂「决胜计划」来了！","body":"老学员想练面试、改简历，或者想了解调剂怎么选学校，欢迎推荐给南京新东方！\n\n12月31日前，部分课程最高立省2000元。我们24小时内反馈，学员成功报名，推荐老师有奖励🧧","parentTitle":"初试结束了，孩子想准备复试，从哪儿开始？","parentBody":"可以先看看目标院校往年的复试要求，再试着做一次自我介绍。需要模拟面试或调剂指导，欢迎私聊了解南京新东方「决胜计划」💚\n\n部分课程早鸟优惠截至12月31日，最高立省2000元。","momentTitle":"🎓 27考研复试／调剂「决胜计划」开启啦！","momentBody":"想练面试、改简历，或是理一理调剂思路？欢迎私聊，聊聊你的目标院校和备考情况。\n\n🎁 12月31日前，部分课程早鸟优惠最高立省2000元！","pics":["graduate-earlybird-1223.webp","graduate-offer-details-1223.webp"],"picLabels":["早鸟海报","课程详情"],"until":"2027-01-01T00:00:00+08:00","tip":"早鸟优惠至2026年12月31日，各课程优惠见海报。"},
-{"cat":"职场成长","special":true,"featured":true,"poster":true,"title":"老师，您的朋友圈里藏着多少大学生？👀","body":"翻翻朋友圈，当年坐第一排的小朋友，是不是都快考研了？\n\n身边有准备四六级、考研、专转本的同学，欢迎推荐给南京中心～\n🧧 24小时内反馈，成功报名享推荐奖励！","internal":true,"pics":["referral-moments-1225.jpg"]},
-{"cat":"职场成长","special":true,"featured":true,"poster":true,"title":"考研初试结束，接下来该做什么？","body":"“老师，我要不要现在就准备复试？”\n\n如果老学员也在纠结复试、调剂或二战，老师们可以把学生版发到朋友圈。有需要的同学，欢迎推荐给我～","parentTitle":"考研初试结束，家长能做些什么？","parentBody":"孩子想聊，就先听听他的感受。准备复试，可以陪他查查院校要求。想再考一年，也可以等他休息好了再一起商量。\n\n关于复试、调剂或二战规划，欢迎私聊💚","momentTitle":"考研初试结束，接下来该做什么？","momentBody":"先好好休息。对初试有把握，可以提前了解复试要求。拿不准，就一起看看调剂信息。就算发挥不理想，也不用急着决定要不要二战。\n\n想聊聊自己的情况，随时来找我～","pics":["graduate-next-1220.jpg","graduate-next-parents-1220.jpg"],"picLabels":["学生版","家长版"]},
-{"cat":"职场成长","special":true,"featured":true,"poster":true,"title":"28考研重要节点，一张图看懂！📚","body":"院校还没定，第一轮复习怎么排？给准备28考研的同学整理了一张备考时间表，老师们可以转发朋友圈。\n\n有老学员想聊择校和复习安排，欢迎推荐给我～","parentTitle":"孩子准备28考研，这个寒假可以先做什么？","parentBody":"先挑两三所感兴趣的学校，看看专业方向和考试科目，再安排第一轮复习。\n\n这张图可以留着和孩子一起看。关于择校、备考，欢迎随时找我聊聊～","pics":["graduate-roadmap-1225.jpg"]},
-{"cat":"职场成长","special":false,"featured":false,"poster":true,"title":"【已结束】12月23日 · 27考研估分与复试调剂规划直播","body":"12月23日18:00—19:00，马老师在抖音「南京新东方考研辅导」直播间分享考研估分、复试时间线和调剂流程。\n\n如果还有同学想了解复试、调剂怎么准备，欢迎私聊交流。","archive":true,"pics":["graduate-live-1223.webp"],"tip":"直播已结束，原海报仅供留存。"},
-{"cat":"职场成长","special":false,"featured":false,"poster":true,"title":"27考研考前提醒｜证件、路线、考试用品","body":"考前帮老学员再对一遍清单吧。准考证、身份证和考点允许携带的文具都带齐了吗？记得提前看好路线，给自己留足时间。祝大家考试顺利！🍀","parentTitle":"27考研考前，家长可以帮孩子做些什么？","parentBody":"一起确认好证件和出行路线，吃点熟悉的饭菜，听听孩子想说的话。一句“辛苦了，早点休息”，就很暖心。💚","archive":true,"pics":["graduate-before-1217.jpg","graduate-before-parents-1217.jpg"],"picLabels":["学生版","家长版"],"tip":"2026年12月19日考前素材，已过期，仅供留存。"},
-{"cat":"职场成长","special":false,"featured":false,"poster":false,"title":"我们的考研老师，又当了一回考生！📝","body":"平时在讲台上提醒大家“注意时间”的老师，到了考研这天，也要自己坐下来掐着表答题。\n\n每年考完回到课堂，再聊起哪道题最费时间，老师也有自己的考场故事了。💚","icon":"📝","tip":"教师日常，可直接发文字。"},
-{"cat":"职场成长","special":true,"featured":true,"title":"一转眼，曾经教过的学生都要迎来大学第一次期末考了！📚","body":"大学可不能只求60分万岁，绩点还关系到奖学金、转专业、保研等。\n\n各位老师可以转发朋友圈，提醒一下咱们的老学员～\n\n有四六级、考研等学习需求的，也欢迎推荐给我哦！🧧","parentTitle":"大学第一次期末考，比想象中更重要！📚","parentBody":"大学可不能只求60分及格啦！绩点还可能影响奖学金、转专业、保研等。\n\n趁着期末季，提醒孩子认真备考，给大学四年开个好头～\n\n有大学学习规划方面的问题，欢迎随时找我聊聊💚","pics":["freshman-finals-1222.jpg"],"poster":true},
-{"cat":"职场成长","special":true,"featured":true,"title":"四级还没过，能考研吗？🤔","body":"四六级刚考完，考研也刚结束，相信不少大学生都有这个疑问。\n\n答案是一般可以！具体还要看目标院校的招生要求。\n\n各位老师可以转发朋友圈，有四六级、考研需求的老学员，欢迎推荐给我～🧧","parentTitle":"四级还没过，能考研吗？🤔","parentBody":"四六级和考研刚刚结束，不少家长可能也有这个疑问。\n\n一般来说，四级没过也可以考研，但英语基础还是要趁早打好！\n\n寒假将至，孩子的四六级和考研英语该如何规划？欢迎家长们私聊咨询～💚","pics":["cet4-graduate-1222.jpg"],"poster":true},
-{"cat":"职场成长","special":true,"featured":true,"title":"老师们，最近有没有收到老学员这样的消息？👀","body":"复试、调剂、二战、28考研备考……这些问题都可以交给我们！\n\n🧧 欢迎私聊推荐，24小时内反馈，成功报名还有推荐红包拿！","pics":["graduate-referral-chat-1221.webp"],"poster":true},
-{"cat":"职场成长","special":true,"featured":true,"title":"🎓 27考研刚结束，30考研的同学已经大一了！","body":"各位老师，曾经教过的学生现在都大几啦？👀\n\n欢迎转发朋友圈，有四六级、考研、保研规划需求的老学员，欢迎推荐给我，还有推荐红包哦～🧧","parentTitle":"27考研刚刚落幕，您知道孩子是哪一届考研人吗？🤔","parentBody":"大一对应30考研，大二对应29考研，大三对应28考研。\n\n备考不必着急，但规划可以早一点！关于孩子的四六级、考研、保研规划，欢迎随时私聊我～💚","pics":["graduate-year-guide-1221.jpg"],"poster":true},
-{"cat":"职场成长","special":true,"featured":true,"title":"初试考完了，复试怎么准备？调剂要提前看吗？","body":"各位老师，老学员问到这些，欢迎推荐给我～\n想聊聊二战、准备28考研，或是大一大二想提前规划的同学，我们也能帮忙！\n\n南京中心24小时内反馈，学员成功报名，推荐老师有红包拿🧧","pics":["graduate-reward-1220-v2.jpg"],"poster":true},
-{"cat":"职场成长","special":true,"featured":true,"title":"🎓 27考研交卷，28考研正式接棒！","body":"各位老师，曾经教过的学生是不是也大三了？👀\n\n欢迎转发朋友圈，有考研需求的老学员推荐给我，成功报名还有推荐红包哦～🧧","parentTitle":"🎓 27考研落幕，28考研正式接棒！","parentBody":"明年的今天，就轮到咱们大三的孩子啦！\n\n这个寒假，选好院校、摸清基础、做好规划。关于考研择校和备考安排，欢迎随时私聊我～💚","pics":["graduate-relay-1220.jpg"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"考研第一天结束啦！💚","body":"各位老师，记得给正在考研的老学员打打气～\n\n考完一科，放下一科。\n真正决定结果的，还有明天的你！🍀","parentTitle":"考研第一天，孩子们辛苦啦！","parentBody":"今晚少问一句“考得怎么样”，多说一句“今天辛苦了”。❤️\n\n好好吃饭，早点休息，明天继续加油！愿所有努力都有回报。","pics":["graduate-evening-1219.jpg"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"考研开考了，大三的同学突然坐不住了！😂","body":"明年的今天就轮到自己啦！\n\n各位老师可以转发朋友圈，身边有考研需求的老学员欢迎推荐给我，成功报名还有推荐红包哦～🧧","parentTitle":"大四忙考试，大三开始慌，大二在观望，大一还在忙四级😂","parentBody":"您家孩子的考研进度到哪一步了？\n\n关于考研择校、专业选择、备考规划，欢迎随时私聊我～💚","pics":["graduate-comic-1219.jpg"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"明天就要考研啦！📝","body":"各位老师，别忘了给曾经教过的考研学子送上一份考前提醒～\n\n带好证件，早点休息，从容赴考！\n\n祝所有考研人一战成硕，我们岸上见！💚","parentTitle":"明天考研，今晚记得和孩子一起核对考前清单，备齐证件和文具，早点休息。","parentBody":"少一点焦虑，多一点鼓励。\n\n愿孩子们从容应考，顺利上岸！🍀","pics":["graduate-checklist-1218.jpg"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"明天考研，给考研人送点好运🍀","body":"邀请各位老师一起转发朋友圈，为考研学子送上祝福！\n\n祝大家考的全会，写的全对！\n一战成硕，成功上岸！💚","parentTitle":"明天就是考研初试啦！","parentBody":"孩子们辛苦了，家长们也辛苦了❤️\n\n今晚少一点叮嘱，多一点鼓励。\n祝孩子们从容应考，超常发挥，一战成硕！🍀","pics":["graduate-blessing-1218-v2.webp"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"27考研即将开考，28考研的同学也该接棒啦！🎓","body":"择校、专业选择、寒假备考，现在就可以提前规划。\n\n各位老师，身边有考研意向的老学员，欢迎推荐给南京中心，成功报名还有推荐红包哦～🧧","parentTitle":"🎓 27考研即将开考，28考研的孩子也该准备起来啦！","parentBody":"考研是一场长跑，提前了解院校专业、打好学科基础、做好寒假学习规划，未来备考才能更加从容。\n\n各位家长，如果孩子有考研意向，欢迎私信我，一起为孩子做好升学规划！💚","pics":["graduate-relay-1216.jpg"],"poster":true},
-{"cat":"职场成长","special":true,"featured":true,"title":"上了大学，寒假还能找新东方！❄️","body":"考研、专转本、四六级，大学阶段的学习，我们也能接力！\n\n各位老师，身边有相关需求的老学员，欢迎推荐给南京中心，成功推荐报名还有红包拿哦～🧧\n\n#新东方日常 #大学事业部","parentTitle":"❄️ 大学生的寒假，怎么安排更有收获？","parentBody":"📚 考研｜提前打好基础\n🎓 专转本｜寒假集中提升\n📝 四六级｜备战下一考季\n\n寒假是休息调整的好时机，也是查漏补缺、自我提升的好机会！\n\n各位家长，如果孩子有寒假学习需求，欢迎私信我，一起做好学习规划～💚","pics":["winter-study-guide-1214.jpg"],"poster":true},
-{"cat":"职场成长","special":true,"featured":true,"title":"大几开始准备考研，才不算晚？🤔","body":"大一太早？大三太晚？其实每个阶段都有不同的准备重点。\n\n整理了一份考研规划攻略，各位老师可以收藏转发～\n\n身边有想考研的老学员，欢迎推荐给南京中心，还有专属推荐奖励哦！🧧\n\n#大学事业部 #职场成长 #考研","parentTitle":"🎓 孩子大几开始准备考研比较合适？","parentBody":"大一打基础，大二定方向，大三系统备考，大四冲刺。\n\n考研不必过早焦虑，但提前规划，才能更加从容！\n\n各位家长，如果孩子有考研意向，或对院校选择、备考规划有疑问，欢迎随时私信我交流～💚","pics":["graduate-study-plan-1214.jpg"],"poster":true},
-{"cat":"职场成长","special":true,"featured":true,"title":"🧧 四六级考完啦，各位老师的推荐红包也来啦！","body":"以前教过的学生，有四六级再战、六级进阶、考研备考需求的，欢迎推荐给我！\n📍南京新东方大学事业部\n🤝 你来推荐，我们跟进，24h内反馈\n🧧 成功推荐报名，还有专属推荐奖励！\n老学员的成长，我们一起接力～","pics":["cet-referral-reward-1213.jpg"],"poster":true},
-{"cat":"职场成长","special":true,"featured":true,"title":"📚 四六级考完，孩子下一步怎么规划？","body":"发挥不理想 👉 寒假集中提升\n感觉四级稳了 👉 提前备考六级\n有升学计划 👉 提前规划考研英语\n\n成绩还没公布，但学习规划可以提前做好！\n各位家长，如果不知道孩子下一阶段该如何安排，欢迎私信我，一起帮孩子做好学习规划～💚","pics":["cet-study-plan-1213.jpg"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":false,"title":"明天四六级，接好运啦！🍀","body":"愿所有参加四六级考试的同学：\n听力全听懂，阅读全看懂，\n翻译下笔顺，作文有思路！\n祝大家超常发挥，顺利过级！\n\n（12月11日考前祝福素材）","pics":["cet-blessing-1211.jpg"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"大学除了四六级，还有哪些考试值得准备？🤔","body":"这周六四六级开考，但大学四年可不只有四六级！\n考研、计算机二级、教资……什么时候考、怎么选？这份考证攻略建议收藏！\n各位老师可以转给已经上大学的老学员，有学习需求也欢迎随时找我哦～💚","pics":["内腿3_画板 1.jpg"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"🔥 四六级考后48小时，推荐黄金期！","body":"这周六四六级开考，考后正是了解老学员学习需求的好时机！\n四六级再战、六级进阶、考研规划，有需求的学员欢迎推荐给我～\n🧧 你来推荐，我们跟进，24h内反馈，还有推荐红包拿！","pics":["内腿3-02.jpg"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"距离四六级还有3天，偷偷给大家塞点干货！🤫","body":"这两天我们大学事业部的老师们还在忙着整理考前资料，四级、六级的作文和翻译预测都准备好啦！\n\n各位老师，如果以前教过的学生这周六要考四六级，可以来找我拿一份资料，给他们送个考前小助攻～\n\n万一刚好复习到了呢！哈哈哈。\n\n祝所有参加四六级考试的小朋友们顺利过级！🍀\n\n#新东方日常 #大学事业部 #四六级 #干货分享","pics":["cet-prediction-1209.png"],"poster":true},
-{"archive":true,"cat":"职场成长","special":false,"featured":true,"title":"新东方的老师们，当年四六级都是一次过的吗？👀","body":"马上又到四六级考试了，突然有点好奇。\n\n咱们新东方这么多老师，当年考四六级的时候，有没有什么难忘的经历？\n\n是裸考飘过，还是反复刷分，又或者是和425分斗智斗勇？\n\n哈哈哈，欢迎评论区分享！\n\n顺便给今年考四六级的小朋友们攒攒好运！🍀\n\n#职场成长 #大学回忆 #四六级 #新东方日常","pics":["cet-meme-1209.png"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"🎓 上了大学，学习还找新东方！","body":"🔥 双十二大学生专属福利来啦！\n\n📚 考研｜报名立减500元，到店抽惊喜大礼\n\n🎁 专转本｜报名立减400~600元，丰厚报名好礼等你拿\n\n📝 四六级｜考前备考资料免费领，寒假课程预约开启\n\n✨ 星巴克、徕芬吹风机、野兽派毛毯、小米护眼仪等惊喜好礼，等你解锁！\n\n从高中到大学，从升学到成长，新东方一路相伴！","pics":["双十二大学生专属福利大促 (1).png"],"poster":true},
-{"archive":true,"cat":"职场成长","special":true,"featured":true,"title":"以前教过的小朋友，现在都开始考四六级了吧！🥹","body":"这周六（12月12日）就是四六级考试啦！\n\n各位老师，如果还和以前的学生保持着联系，别忘了提醒他们带好准考证、身份证、耳机和考试文具哦～\n\n我们大学事业部也整理了一份考前作文、翻译预测押题资料，有需要的老师可以直接私信我，免费领取，转送给自己的老学员！\n\n从高中到大学，毕业了也别忘了给他们加加油呀！💚\n\n#新东方日常 #大学事业部 #四六级 #教育有温度","pics":["内续物料四六级考前提醒.jpg"],"poster":true},
-{"cat": "职场成长", "special": true, "featured": true, "title": "27考研结班啦！下一站，研究生！🎓", "body": "结班仪式上，老师们还有讲不完的考前叮嘱，同学们也认真写下了自己的上岸心愿。\n\n从最初的备考规划，到如今即将奔赴考场，一路走来真的很不容易。\n\n最后这段时间，稳住心态，正常发挥，把会做的题都做对！\n\n希望明年春天，收到的都是大家的好消息。🌸\n\n南京新东方考研，陪你走完最后一程，我们岸上见！\n\n#新东方日常 #大学事业部 #27考研 #我们一定会上岸", "pics": ["graduation-group.jpg", "graduation-wish.jpg"]},
-{cat:'职场成长',special:true,featured:true,title:'好家伙，AI也开始给我们做推荐了😂',body:'最近校区多了一个挺有意思的展架。\n\n把「江苏考研机构推荐」交给不同的AI平台，展架上收录的7组回答里，都出现了南京新东方考研。\n\n作为大学事业部的一员，看到这个还是有点小骄傲的～\n\n#新东方日常 #大学事业部 #工作随手拍',pics:['ai-1.jpg','ai-2.jpg']},
-{cat:'美食探店',icon:'🍜',title:'人一到冬天就很容易被碳水收买🥹',body:'上班的时候：晚上一定要少吃点。\n下班的时候：算了，上班已经很辛苦了。\n\n南京还有什么值得吃的小店吗？想要本地人偷偷去吃的那种！\n\n#美食探店 #打工人的快乐',tip:'配图：自己的晚餐随手拍'},
-{cat:'职场成长',special:true,icon:'💻',title:'在新东方上班久了的职业病',body:'听到别人说家里孩子上大学了，第一反应就是：大几了？四六级过了吗？准备考研吗？\n\n有没有其他业务线的老师也有这种职业病？想听听你们的版本哈哈哈。\n\n#职场日常 #大学事业部',tip:'配图：办公桌或校区随手拍'},
-{cat:'旅行户外',icon:'🌳',title:'周末想出去走走',body:'不想赶景点，也不想做攻略，就想找个地方走走晒晒太阳。南京周边有什么适合放空的地方吗？\n\n#旅行户外 #周末去哪儿',tip:'配图：自己的散步照片'},
-{cat:'生活好物',icon:'☕',title:'办公室好物互相安利一下',body:'有没有那种买之前觉得没必要，买完天天用的小东西？想看看大家的办公桌上都藏着什么宝贝。\n\n#生活好物 #办公室日常',tip:'配图：自己的办公桌'},
-{cat:'读书',icon:'📚',title:'求一本不费脑子的书',body:'年底事情有点多，想找一本睡前能翻几页的书，不求学到什么，单纯好看就行。大家有什么推荐？\n\n#读书 #睡前日常',tip:'配图：自己的书或书桌'}];
-const cats=['每日推荐','全部','内推专项','往期素材','美食探店','旅行户外','亲子家庭','生活好物','职场成长','宠物生活','运动健康','人文艺术','读书'];let current=cats[0];const $=id=>document.getElementById(id);function archived(i){return i.archive || (i.until && Date.now()>=Date.parse(i.until))}
-function match(i,q){
- if(q) return [i.title,i.body,i.cat,i.parentTitle,i.parentBody,i.momentTitle,i.momentBody,i.tip,i.label,i.channel,i.internal?'仅供内部推荐':''].join(' ').toLowerCase().includes(q);
- if(current==='每日推荐')return i.featured&&!archived(i);
- if(current==='往期素材')return archived(i);
- return current==='全部'||current==='内推专项'&&i.special||i.cat===current;
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f8f7">
+<title>新东方之家内推素材库 · 南京中心</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23007658'/%3E%3Cpath fill='white' d='M6 11L19 16V32L6 27M34 11L21 16V32L34 27'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f2a;--green:#00795a;--forest:#054739;--soft:#e7f6ee;--muted:#677971;--line:#e2e9e6;--focus:#03a981;--shadow:0 3px 9px #16453806,0 1px 3px #16453805;color-scheme:light}
+html{scroll-padding-top:76px;scrollbar-gutter:stable}
+body{margin:0;background:#f6f8f7;color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}h1,h2,h3,p,button,input,select{margin:0}h1,h2,h3{line-height:1.35}
+button,a,select,input{font:inherit;color:inherit}button,a{display:inline-flex;justify-content:center;align-items:center;gap:7px;cursor:pointer;text-decoration:none;font-weight:550;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button,input{padding:0;border:none;background:none}
+button,a,.selectbox{transition:background-color .16s,color .16s,box-shadow .16s,transform .16s}
+button:active,a:active{transform:scale(.98)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+input:focus,select:focus{outline:none}
+.ico{height:1.2em;width:1.2em;flex:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;vertical-align:middle}
+.wrap{width:min(1190px,92%);margin:0 auto}
+.plain{color:var(--muted)}
+.primary,.secondary{height:42px;font-size:14px;border-radius:10px;padding:0 15px;font-weight:600}
+.primary{background:var(--green);color:#fff}
+.secondary{background:white;box-shadow:0 0 0 1px #dbe7e1 inset;color:#20453a}
+@media(hover:hover){.primary:hover{background:#00674d;box-shadow:0 3px 6px #00432c18}.secondary:hover,.plain:hover,.channel:hover{color:var(--green);background:#eff8f3}}
+.brand{display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:.02em;font-size:19px;white-space:nowrap}
+.brand>svg{width:35px;height:35px;flex-shrink:0}
+.brand span{border-left:1px solid #a1b5ac88;padding-left:15px;margin-left:5px;font-size:14px;line-height:1.2;font-weight:500;color:#546c62}
+.art>svg{display:block;width:100%;height:auto}
+#accessGate{min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:28px 18px 6px;background:radial-gradient(ellipse at 0 8%,#ddf3e9 0,transparent 55%),radial-gradient(ellipse at 89% 90%,#e2f3ec 0,transparent 60%),#f5f8f6}
+.welcome{width:min(896px,100%);display:grid;grid-template-columns:1fr 1fr;border-radius:26px;background:#fff;box-shadow:0 30px 85px -18px #1644371d,0 3px 12px #16443707;overflow:hidden}
+.splash,.banner{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(112deg,#e4f6ed 6%,#d0f1e3 76%,#c0ebdb)}
+.splash:before,.banner:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(circle,#24967125 1px,transparent 1.3px) center/16px 16px;mask-image:linear-gradient(115deg,transparent 13%,black 80%,transparent)}
+.splash:after,.banner:after{content:"";position:absolute;border-radius:50%;z-index:-2;box-shadow:0 0 0 42px #ffffff30,0 0 0 96px #ffffff27;border:1px solid #ffffffb0;right:-20%;bottom:-68%;width:95%;aspect-ratio:1}
+.splash{padding:40px 0;display:flex;flex-direction:column;align-items:center;gap:29px}
+.splash .brand{align-self:flex-start;margin-left:9%}
+.splash .art{width:94%;margin:auto}
+.entry{min-height:435px;padding:48px clamp(32px,5vw,58px);display:grid;align-items:center}
+.entry h1{font-size:32px;letter-spacing:.015em}
+.intro,.gate-note{color:var(--muted);font-size:14px}
+.intro{margin-top:10px;margin-bottom:32px}
+.entry label{font-weight:600;font-size:14px}
+.password,.searchbox{display:flex;align-items:center;background:#fff;border-radius:12px;gap:10px;position:relative;color:#6c8279;padding-left:15px}
+.password{border:1px solid #cedbd4;height:50px;margin-top:8px}
+.password input,.searchbox input{flex:1;min-width:0;height:100%;border:0;font-size:15px;color:var(--ink)}
+.password input::placeholder,.searchbox input::placeholder{color:#83928e}
+.password:focus-within,.searchbox:focus-within,.selectbox:focus-within{box-shadow:0 0 0 3px #00875b20;border-color:#00936b}
+.password button,.searchbox button{width:42px;height:42px;border-radius:10px}
+#accessError{font-size:13px;color:#b04426;min-height:32px;padding-top:4px}
+#accessSubmit{width:100%;height:49px;font-size:16px;gap:12px}
+.gate-note{margin:26px auto 0;font-size:12px}
+header{background:#fff;box-shadow:0 1px 0 #182e2412;position:sticky;top:0;z-index:10}
+.top{display:flex;align-items:center;height:70px;gap:30px}
+#views{margin-left:auto;display:flex;align-self:stretch;gap:30px}
+#views button{position:relative;color:#5c6d65;font-size:15px}
+#views button[aria-pressed=true]{color:var(--green);font-weight:700}
+#views button[aria-pressed=true]:after{content:"";position:absolute;bottom:0;left:1px;right:1px;height:3px;background:var(--green);border-radius:3px 3px 0 0}
+#siteLock{height:35px;border-radius:8px;font-size:14px;padding:0 8px;position:relative}
+#siteLock:before{content:"";position:absolute;left:-12px;top:8px;height:19px;width:1px;background:var(--line)}
+.banner{border-radius:22px;margin:26px 0 22px;display:flex;align-items:center;height:184px;justify-content:space-between;background:linear-gradient(112deg,#def4e9,#d5f4e6 68%,#c4eddb)}
+.banner:before{mask-image:linear-gradient(100deg,transparent 28%,#000 87%)}
+.banner:after{width:40%;right:2%;bottom:-167%;box-shadow:0 0 0 50px #fff3,0 0 0 106px #ffffff26}
+.hero-text{width:57%;position:relative;padding-left:3.6%;z-index:1}
+.hero-text h1{display:inline-block;position:relative;color:#083f32;font-weight:800;font-size:34px;letter-spacing:.025em}
+.hero-text h1:before{content:"";position:absolute;z-index:-1;width:46%;height:8px;right:-3px;bottom:3px;background:#ffdc66;border-radius:80% 40%;transform:rotate(-3deg)}
+.banner .art{position:absolute;width:313px;right:6%;bottom:2%}
+.searchbox{height:49px;max-width:500px;margin-top:18px;box-shadow:0 2px 6px #3574570c,0 0 0 1px #1660430a;gap:12px}
+.searchbox .ico{width:20px;height:20px}
+.searchbox kbd{border-radius:5px;background:#f6f8f7;box-shadow:0 0 0 1px #e9edeb inset;text-align:center;color:#74857e;width:25px;margin-right:12px;line-height:25px;font-size:13px}
+.searchbox:has(input:not(:placeholder-shown)) kbd,input::-webkit-search-cancel-button{display:none}
+.filterbar,#filters,.summary,.selectbox,.summary #status,.actions,.headline,.tabs{display:flex;align-items:center}
+.filterbar{justify-content:space-between;gap:14px;border-bottom:1px solid #dfe7e3;padding-bottom:18px}
+#filters{gap:6px;flex-wrap:wrap}
+#filters button,.channel{padding:0 16px;color:#556960;font-size:15px;height:38px;border-radius:11px}
+#filters button[aria-pressed=true]{background:var(--forest);color:white;font-weight:600}
+#filters button[aria-pressed=false]:hover{background:#e7eee9}
+.selectbox{gap:8px;position:relative;white-space:nowrap}
+.selectbox select{cursor:pointer;opacity:0;position:absolute;inset:0;width:100%;height:100%;font-size:16px;color:#162f27;z-index:1}
+.selectbox .ico:last-of-type{width:15px;height:15px;stroke-width:2}
+.channel{background:#fff;border:1px solid #dde5e1;font-weight:500;font-size:14px;padding:0 12px;flex-shrink:0;color:#334c43}
+.summary{gap:10px;min-height:70px}
+h2{font-size:20px;letter-spacing:.01em}
+#n{font-size:13px;color:#61746d;font-variant-numeric:tabular-nums}
+#status{gap:6px;color:var(--muted);margin-left:auto;font-size:13px}
+#status svg{color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{border-radius:18px;overflow:hidden;background:white;box-shadow:var(--shadow);border:1px solid #e4eae6;display:flex;flex-direction:column;position:relative;transition:box-shadow .2s}
+@media(hover:hover){.card:hover{box-shadow:0 7px 22px #18493712}}
+.photo{position:relative;overflow:hidden;isolation:isolate;background:var(--bg,#e8efec);height:clamp(226px,22vw,282px);flex-shrink:0}
+.photo.loaded:before{content:"";position:absolute;inset:-28px;background:var(--cover) center/cover;filter:blur(28px);opacity:.28;z-index:-1}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,#fff8,#ffffff0a);z-index:-1}
+.preview{height:100%;width:100%;cursor:zoom-in;padding:13px 0}
+.preview img{height:100%;width:auto;max-width:100%;object-fit:contain;box-shadow:0 7px 16px #172b2530,0 1px 3px #142b2318;border-radius:6px;transition:transform .22s}
+@media(hover:hover){.preview:hover img{transform:scale(1.025)}}
+.bookmark,.badge,.zoom,.stack,.close,#toTop{display:inline-flex;align-items:center;justify-content:center;position:absolute;background:#fffffff0;border-radius:11px;font-size:13px;box-shadow:0 1px 4px #1737290d;gap:4px;font-weight:550}
+.bookmark,.zoom,.close{width:34px;height:34px;right:13px;font-size:16px}
+.bookmark{top:13px}
+.bookmark[aria-pressed=true],.bookmark:hover,.headpin[aria-pressed=true]{color:var(--green)}
+[aria-pressed=true] .ico.use-pin{fill:currentColor}
+.zoom{bottom:13px;color:#344b43}
+.badge,.stack{left:13px;padding:5px 10px;color:var(--forest);top:13px;border-radius:9px;font-size:12px}
+.badge.private{background:#fff3d8;color:#855424}
+.stack{top:auto;bottom:13px;color:#31463e;gap:5px}
+.content{padding:18px 19px;display:flex;flex-direction:column;flex:1;min-width:0}
+.headline{gap:9px;justify-content:space-between;flex-wrap:wrap}
+.headline h3{font-size:18px;letter-spacing:-.02em;font-weight:700}
+.vers{font-size:13px;padding:5px 9px;line-height:20px;border-radius:8px;color:#07684d;background:#e6f6ef;gap:5px;font-weight:600;margin-left:auto}
+.vers:hover{background:#d4f1e4}
+.vers.manual,.alert{color:#995018;background:#fff3e0}
+.tabs{gap:18px;font-size:13px;margin:11px 0 10px;border-bottom:1px solid #edf0ee;white-space:nowrap}
+.tabs button,.tabs span{min-height:34px;padding-bottom:5px;color:#687a73;font-weight:500;position:relative}
+.tabs span{display:inline-flex;align-items:center}
+.tabs button[aria-pressed=true],.tabs span{color:var(--green);font-weight:650}
+.tabs button[aria-pressed=true]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;background:var(--green);height:2px;border-radius:2px}
+.excerpt{white-space:normal;display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.65;text-align:left;color:#465952;font-weight:400;width:100%;overflow-wrap:anywhere}
+.excerpt:hover{color:var(--green)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;padding-top:17px}
+.alert{font-size:12px;margin-top:9px;padding:5px 8px;border-radius:6px}
+#empty{text-align:center;background:white;border:1px dashed #d3e2d9;padding:50px 16px;border-radius:18px;color:var(--muted)}
+#empty>svg{width:38px;height:38px;margin-bottom:14px;color:#7d9e8e}
+#empty h2{font-size:18px;color:var(--ink)}
+#empty p{font-size:14px;margin:7px auto 18px}
+footer{text-align:center;font-size:13px;padding:46px 0 32px;line-height:2;color:#6a7d75}
+footer div{font-size:12px}
+#toTop{width:42px;height:42px;position:fixed;bottom:30px;right:3%;border:1px solid var(--line);font-size:18px;box-shadow:0 3px 15px #14372312;z-index:5}
+#toast{position:fixed;bottom:calc(36px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#143e34;color:white;box-shadow:0 3px 20px #082e2121;padding:12px 20px;border-radius:12px;z-index:70;white-space:nowrap;font-size:14px}
+#toast .ico{margin-right:8px;color:#92edbf}
+
+body:has(dialog[open]){overflow:hidden}
+dialog{background:white;color:inherit;max-width:calc(100vw - 32px);max-height:92vh;max-height:92dvh;width:866px;border-radius:22px;box-shadow:0 20px 100px #00130b44;border:0;padding:0;overscroll-behavior:contain}
+dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
+.close{top:15px;right:15px;z-index:3;background:#f4f8f6;color:var(--ink)}
+#detail{display:grid;grid-template-columns:46% minmax(0,1fr)}
+.detailImage{position:relative;display:flex;align-items:center;justify-content:center;background:#ebf2ee;padding:20px;min-height:486px}
+.detailImage a{cursor:zoom-in}
+.detailImage img{max-height:min(76vh,671px);max-width:100%;width:auto;object-fit:contain;border-radius:8px;box-shadow:0 5px 22px #092f2221}
+.openfull{position:absolute;right:15px;bottom:15px;background:#fff;color:#244638;padding:7px 12px;font-size:13px;border-radius:9px;box-shadow:0 2px 9px #16382822}
+#detail .content{padding:34px 30px 26px}
+.meta{font-size:13px;color:var(--green);margin-right:28px}
+#detail h2{font-size:24px;margin:10px 0 16px}
+.variants{display:flex;gap:7px;flex-wrap:wrap}
+.variants button{background:#f0f4f2;font-size:13px;padding:7px 12px;border-radius:8px;font-weight:500}
+.variants button[aria-pressed=true]{background:var(--forest);color:#fff}
+#detail .tabs{margin-top:18px;font-size:14px}
+#detail .fullcopy{white-space:pre-wrap;font-size:15px;line-height:1.78;color:#2c423b;margin:5px 0 15px;overflow-wrap:anywhere;user-select:text}
+.note{color:#687972;font-size:13px;margin:5px 0 10px}
+#detail .actions{position:sticky;bottom:0;background:white;padding-bottom:12px}
+#detail .actions>*{height:46px}
+@media(max-width:1120px){
+ .wrap{width:94%}#filters button{font-size:14px;padding:0 12px} .grid{gap:15px}.content{padding:15px}
+ .headline h3{font-size:16px}.tabs{gap:14px}.vers{font-size:12px;padding:4px 7px}.primary,.secondary{padding:0 9px}.banner .art{right:3%}
 }
-async function copyText(value){
+@media(max-width:970px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.photo{height:260px}.content{padding:18px}.headline h3{font-size:18px}
+ .banner{height:165px}.banner .art{width:283px}.hero-text h1{font-size:31px}.hero-text{width:56%}
+ #views{gap:18px}.filterbar{gap:6px}#filters button{font-size:14px;padding:0 10px}#filters{gap:2px}
+ .entry{min-height:392px}.intro{font-size:13px}.splash{padding:32px 0}.splash .brand{margin-left:8%}
+}
+@media(max-width:760px){
+ .top{gap:15px}.brand span{display:none}#views{gap:16px}#siteLock:before{display:none}
+ #views button{font-size:14px;gap:5px}.photo{height:243px}.headline h3{font-size:16px}.grid{gap:14px}.content{padding:14px}
+ .filterbar{flex-wrap:wrap;gap:12px;padding-bottom:12px}#filters{gap:5px}#filters button{padding:0 12px}
+ .hero-text{width:59%}.banner .art{width:40%;right:1.5%;bottom:7%}
+ .searchbox{height:44px;margin-top:15px}.searchbox input{font-size:14px}.searchbox kbd{display:none}
+ .entry{padding:28px}.intro{margin-bottom:22px}.splash .brand span{display:inline}
+ .actions{gap:7px}.tabs{gap:12px}.summary{min-height:60px}
+ #detail .content{padding:35px 18px 10px}#detail h2{font-size:20px}
+}
+@media(max-width:660px){
+ .wrap{width:calc(100% - 32px)}html{scroll-padding-top:96px}
+ .welcome{max-width:415px;grid-template-columns:1fr;border-radius:21px}
+ .splash{height:203px;gap:0;padding:20px 0 8px}.splash .art{width:245px;position:absolute;bottom:4px}
+ .splash .brand{margin-left:23px}.splash .brand span,.brand span{font-size:12px;display:inline;margin-left:3px;padding-left:11px}
+ .entry{min-height:0;padding:27px 26px 30px}.entry h1{font-size:26px}.intro{margin:7px 0 22px;font-size:13px}#accessError{min-height:27px}
+ .password input,.searchbox input{font-size:16px}.password input::placeholder,.searchbox input::placeholder{font-size:14px}
+ .gate-note{font-size:11px;margin-top:19px}
+ .top{height:auto;display:grid;grid-template-columns:auto auto;gap:0;padding-top:10px}
+ .brand{font-size:17px;gap:8px}.brand>svg{width:30px;height:30px}
+ #views{margin:1px 0 0;grid-row:2;grid-column:1/-1;gap:0;justify-content:space-between;padding:0 3px}
+ #views button{font-size:14px;height:44px;gap:6px}
+ #siteLock{justify-self:end;font-size:13px;padding:0 4px;gap:5px}
+ .banner{height:138px;border-radius:16px;margin:14px 0;align-items:flex-end;padding:0 16px 14px}
+ .banner .art{width:149px;bottom:auto;top:-1px;right:3px}.hero-text{width:100%;padding:0}
+ .hero-text h1{font-size:24px}.hero-text h1:before{height:6px}
+ .searchbox{margin-top:16px;height:43px;max-width:none;padding-left:12px;border-radius:10px;gap:8px}
+ .filterbar{border:none;display:block;padding:0;position:relative}
+ #filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ #filters button,.channel{font-size:13px;background:#fff;box-shadow:inset 0 0 0 1px #e2e9e6;padding:0 2px;height:35px;border-radius:9px;color:#41534c}
+ #filters button[aria-pressed=true]{box-shadow:none}
+ .channel{position:absolute;bottom:0;right:0;width:calc(25% - 5.25px);border:none;gap:2px;justify-content:center;font-weight:550}
+ .channel .ico:first-child{display:none}.channel .ico:last-of-type{width:12px}
+ .summary{gap:7px;min-height:57px}.summary h2{font-size:17px}#n{font-size:12px}
+ #status{font-size:11px;gap:4px}.grid{grid-template-columns:minmax(0,1fr);gap:16px}
+ .card{border-radius:15px;display:grid;grid-template-columns:minmax(0,39%) minmax(0,1fr);grid-template-rows:auto auto;padding:13px;gap:12px;background:#fff;align-items:stretch}
+ .card .content{display:contents}
+ .photo{height:auto;width:100%;min-height:209px;align-self:stretch;display:flex;justify-content:center;border-radius:10px}
+ .preview{height:100%;padding:0;position:absolute;inset:0}
+ .preview img{width:100%;height:100%;border-radius:0;box-shadow:none;object-fit:contain}
+ .card .bookmark{right:11px;top:11px;background:#fff;box-shadow:none;width:31px;height:29px;font-size:16px;z-index:1}
+ .card .zoom{display:none}.stack{top:auto;left:6px;bottom:6px;font-size:11px;padding:3px 6px;background:#153427cc;color:white;border-radius:6px}
+ .card .badge{position:static;background:transparent;font-size:11px;box-shadow:none;padding:1px 0;justify-content:flex-start;margin:0 27px 2px 0;display:flex;color:#067554}
+ .badge.private{color:#995316}.card .summaryText{min-width:0;min-height:209px}
+ .card .headline{gap:6px;display:flex;align-items:flex-start;flex-direction:column}
+ .card .headline h3{font-size:16px;line-height:1.35}.vers{margin:0;padding:3px 8px;font-size:12px;gap:6px}
+ .tabs{font-size:12px;gap:10px;margin:7px 0}
+ .tabs button,.tabs span{min-height:28px;padding-bottom:4px}
+ .excerpt{font-size:13px;line-height:1.62;-webkit-line-clamp:4;line-clamp:4}
+ .card .actions{grid-column:1/-1;padding-top:0;gap:9px}.actions>*{height:41px;font-size:14px}
+ dialog{max-height:95dvh;max-width:calc(100% - 16px);border-radius:17px}
+ #detail{display:block}.detailImage{min-height:0;padding:12px}
+ .detailImage img{max-height:42vh;max-height:42dvh}
+ #detail .content{padding:16px 18px 0}.close{position:sticky;float:right;margin-left:-40px;top:10px;right:10px;z-index:3}
+ #detail h2{font-size:19px;margin:6px 0 12px}#detail .tabs{margin:12px 0 8px;gap:19px}
+ #detail .fullcopy{font-size:14px;margin:4px 0}#detail .actions{padding:12px 0 16px}
+ .variants{gap:6px}.variants button{font-size:12px;padding:7px 10px}
+ footer{padding:26px 0 20px}
+}
+@media(max-width:380px){
+ .wrap{width:calc(100% - 22px)}.channel{font-size:12px}.card{padding:10px;gap:9px}.tabs{gap:7px;font-size:11.5px}
+ .card .headline h3{font-size:15px}.excerpt{font-size:12.5px}.brand span{padding-left:8px}#filters button{font-size:12px}
+ #status .ico{display:none}#status{font-size:10px}.banner .art{width:131px;top:3px}#views button{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol viewBox="0 0 40 40" id="mark">
+ <rect width="40" height="40" fill="#00785b" rx="12"/>
+ <path fill="#c7f6de" d="M6.5 10.8q6.5.2 12.5 5.2v16Q13 28 6.5 27.5Z"/>
+ <path fill="#fff" d="M33.5 10.8Q27 11 21 16v16q6-4 12.5-4.5Z"/>
+ <path fill="#ffe486" d="M20 3q.9 5.3 6 6-5 .5-6 5-1-4.5-6-5 5-1 6-6"/>
+</symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4c3-.4 6 .3 9 2.4C15 4.3 18 3.6 21 4v15c-3-.3-6 .3-9 2-3-1.7-6-2.3-9-2V4Z"/><path d="M12 6v14"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.7L5 21Z"/></symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M12 6.5v6l3.5 2"/></symbol>
+<symbol id="i-archive" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="4.5" rx="1.2"/><path d="M4 8v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8m-11 4h6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="11" rx="2.5"/><path d="M7.5 10.5V7a4.5 4.5 0 0 1 9 0v3.5M12 15v2"/></symbol>
+<symbol id="i-exit" viewBox="0 0 24 24"><path d="M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5m6-13 5 5-5 5m-7-5h12"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12c5-10 15-10 20 0-5 10-15 10-20 0Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+<symbol id="i-hide" viewBox="0 0 24 24"><path d="M2 2l20 20M5 6.5A18 18 0 0 0 2 12c4 6.5 9 9 15 5m-7-12q7-1 12 7l-2 3m-11-5a3.5 3.5 0 0 0 5 5"/></symbol>
+<symbol id="i-go" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5v-.5A1.5 1.5 0 0 0 13.5 3h-9A1.5 1.5 0 0 0 3 4.5v9A1.5 1.5 0 0 0 4.5 15H5"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+<symbol id="i-forward" viewBox="0 0 24 24"><path d="M14 4h6v6M10 14 20 4M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+<symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5-10-5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7m-7-6v14"/></symbol>
+</defs></svg>
+<template id="illustration"><svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" fill="none" aria-hidden="true">
+<defs>
+  <linearGradient id="art-back" x1="0" y1="0" x2=".95" y2=".7">
+    <stop stop-color="#13af8b"/><stop offset=".45" stop-color="#007b64"/><stop offset="1" stop-color="#094e48"/>
+  </linearGradient>
+  <linearGradient id="art-cover" x1=".1" y1="0" x2=".85" y2="1">
+    <stop stop-color="#51e0ab"/><stop offset=".45" stop-color="#0cbe8a"/><stop offset=".85" stop-color="#009771"/><stop offset="1" stop-color="#047e64"/>
+  </linearGradient>
+  <linearGradient id="art-edge" x1=".05" y1=".05" x2=".85" y2="1">
+    <stop stop-color="#d0ffdf"/><stop offset=".65" stop-color="#6aebbc"/><stop offset="1" stop-color="#009f74"/>
+  </linearGradient>
+  <linearGradient id="art-page" x1=".15" y1="0" x2=".6" y2="1">
+    <stop stop-color="#fff"/><stop offset=".5" stop-color="#fffcf0"/><stop offset="1" stop-color="#cbeadc"/>
+  </linearGradient>
+  <linearGradient id="art-sun" x1=".1" y1="0" x2=".8" y2="1">
+    <stop stop-color="#ffe97b"/><stop offset=".6" stop-color="#ffbb35"/><stop offset="1" stop-color="#ed8220"/>
+  </linearGradient>
+  <linearGradient id="art-sky" x1=".2" y1="0" x2=".6" y2="1">
+    <stop stop-color="#8dd9e0"/><stop offset="1" stop-color="#e3fff1"/>
+  </linearGradient>
+  <linearGradient id="art-wing" x1=".4" y1="0" x2=".65" y2="1">
+    <stop stop-color="#fff"/><stop offset=".62" stop-color="#fffffa"/><stop offset="1" stop-color="#ccefeb"/>
+  </linearGradient>
+  <radialGradient id="art-ground"><stop stop-color="#339f81" stop-opacity=".35"/><stop offset="1" stop-color="#339f81" stop-opacity="0"/></radialGradient>
+  <filter id="art-blur" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5"/></filter>
+  <path id="art-star" d="M0 -14C1.5 -5 4 -2 12 0C4 2 1.5 5 0 14C-1.5 5 -4 2 -12 0C-4 -2 -1.5 -5 0 -14Z"/>
+</defs>
+<ellipse cx="236" cy="241" rx="167" ry="22" fill="url(#art-ground)"/>
+<path d="M67 166C25 133 81 68 180 52C262 38 382 66 408 126C439 196 325 218 268 221C220 224 91 208 67 166Z" fill="none" stroke="white" stroke-width="1.6" opacity=".89"/>
+<path d="M306 214C361 207 435 158 397 130C362 104 355 173 397 148C415 137 418 103 402 82" stroke="#1eaa8b" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 7"/>
+<g transform="rotate(-7 225 173)">
+  <!-- Back cover, paper lining and curved spine -->
+  <path fill="#087960" d="M100 84Q99 71 113 71H180Q188 71 193 78L202 91H305Q318 91 318 104L336 220Q338 236 322 236H135Q118 236 116 221Z"/>
+  <path fill="url(#art-back)" d="M100 81Q99 68 113 68H180Q188 68 193 75L202 88H305Q318 88 318 101L336 217Q338 233 322 233H135Q118 233 116 218Z"/>
+  <path d="M101 83Q100 69 113 69H180Q188 69 193 76L202 89" stroke="#5ed8ad" stroke-width="2.5"/>
+  <path d="M107 87Q107 80 113 80H172Q180 80 185 87L194 99H293L310 223H131Z" fill="#075f52" opacity=".6"/>
+  <!-- Golden rear insert -->
+  <g transform="rotate(-13 208 125)">
+    <rect x="143" y="37" width="133" height="158" rx="12" fill="#ec892b"/>
+    <rect x="143" y="32" width="133" height="158" rx="12" fill="url(#art-sun)"/>
+    <rect x="144" y="33" width="131" height="156" rx="11" stroke="#fff3b4" stroke-width="2" opacity=".88"/>
+    <path d="M159 52H208M159 65H240" stroke="white" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+    <circle cx="168" cy="91" r="10" fill="#fff5ca"/>
+  </g>
+  <!-- Poster pair -->
+  <g transform="rotate(2 215 107)">
+    <rect x="171" y="30" width="142" height="184" rx="12" fill="#125855" opacity=".18" filter="url(#art-blur)"/>
+    <rect x="169" y="25" width="143" height="182" rx="12" fill="#bdddcf"/>
+    <rect x="169" y="21" width="143" height="182" rx="12" fill="url(#art-page)" stroke="white" stroke-width="2"/>
+    <rect x="179" y="31" width="123" height="120" rx="7" fill="#88dbc5"/>
+    <path d="M179 64Q202 68 215 54T265 37L277 142H179Z" fill="#27b68f"/>
+    <path d="M179 78Q202 71 211 66T256 57L270 150H179Z" fill="#148872"/>
+  </g>
+  <g transform="rotate(16 265 118)">
+    <rect x="212" y="51" width="133" height="154" rx="12" fill="#14584e" opacity=".31" filter="url(#art-blur)"/>
+    <rect x="217" y="50" width="135" height="163" rx="12" fill="#b7d5cc"/>
+    <rect x="217" y="46" width="135" height="163" rx="12" fill="url(#art-page)" stroke="#fff" stroke-width="2"/>
+    <rect x="227" y="56" width="115" height="114" rx="6" fill="url(#art-sky)"/>
+    <circle cx="312" cy="81" r="15" fill="#fff1ac"/>
+    <circle cx="312" cy="81" r="13" fill="url(#art-sun)"/>
+    <path d="M227 108L257 76Q263 69 270 77L301 110L342 108V166H227Z" fill="#56bf9d"/>
+    <path d="M251 83L257 76Q263 69 270 77L282 90L267 84L260 88Z" fill="#f4ffef"/>
+    <path d="M227 123Q254 114 292 104Q328 93 342 102V164H227Z" fill="#0b927e"/>
+    <path d="M227 102Q277 105 316 133L342 146V167H227Z" fill="#95d26f"/>
+  </g>
+  <!-- Front pocket -->
+  <path d="M116 202L113 145Q112 131 128 131H189Q200 131 207 124L222 110Q229 104 237 104H335L320 216H131Z" fill="#024e40" filter="url(#art-blur)" opacity=".28"/>
+  <path d="M119 216L116 151Q115 137 130 137H194Q202 137 210 130L225 116Q231 111 238 111H352Q368 111 365 127L344 222Q341 236 326 236H135Q119 236 119 216Z" fill="#056351"/>
+  <path d="M119 216L116 149Q115 134 130 134H194Q202 134 210 127L225 113Q231 108 238 108H352Q368 108 365 124L344 219Q341 233 326 233H135Q119 233 119 216Z" fill="url(#art-back)"/>
+  <path d="M119 213L116 148Q115 134 130 134H194Q202 134 210 127L225 113Q231 108 238 108H352Q368 108 365 124L344 214Q341 228 326 228H135Q119 228 119 213Z" fill="url(#art-cover)" stroke="url(#art-edge)" stroke-width="2.5"/>
+  <path d="M126 216L125 151Q125 143 134 143H195Q207 143 217 133L232 120Q235 117 241 117H345" stroke="#a9f9d2" stroke-width="2" opacity=".58" stroke-linecap="round"/>
+  <path d="M192 228C256 210 300 170 335 109H353Q368 109 365 124L344 214Q341 228 326 228Z" fill="#00886c" opacity=".17"/>
+  <!-- Open book mark -->
+  <g transform="translate(235 176) skewX(-6)">
+    <path d="M-32 -13Q-18 -18 -3 -9V19Q-18 10 -32 14ZM32 -13Q18 -18 3 -9V19Q18 10 32 14Z" fill="#036950" opacity=".35" transform="translate(0 4)"/>
+    <path d="M-32 -13Q-18 -18 -3 -9V19Q-18 10 -32 14ZM32 -13Q18 -18 3 -9V19Q18 10 32 14Z" fill="#f3fff2"/>
+    <path d="M-13 -15Q-6 -15 0 -10Q7 -16 13 -15" stroke="#f3fff2" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M13 -14L22 -15V0L17.5 -4L13 0Z" fill="#ffcf56"/>
+  </g>
+  <path d="M307 211H327" stroke="#a3f8d2" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+</g>
+<!-- Folded plane -->
+<g transform="rotate(-7 401 58)" stroke-linejoin="round" stroke-width="2.4">
+  <path d="M345 45L455 22L408 87L382 69L365 78L370 58Z" fill="#177f68" opacity=".18" transform="translate(0 6)" filter="url(#art-blur)"/>
+  <path d="M371 57L365 80L404 62L455 22Z" fill="#259b88" stroke="#259b88"/>
+  <path d="M365 80L382 64L391 69Z" fill="#0a7265" stroke="#0a7265"/>
+  <path d="M345 45L455 22L371 58Z" fill="#fff" stroke="#fff"/>
+  <path d="M381 63L455 22L408 86Z" fill="url(#art-wing)" stroke="#fff"/>
+  <path d="M371 58L455 22L381 63L365 80Z" fill="#88d7ce" stroke="#88d7ce"/>
+</g>
+<path d="M319 37L327 27M325 49L344 40" stroke="#ffb137" stroke-width="4.5" stroke-linecap="round"/>
+<g xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#art-star" x="71" y="71" fill="url(#art-sun)" transform="translate(-35 -35) scale(1.5)"/>
+<use xlink:href="#art-star" x="91" y="47" fill="#ffba33" transform="translate(23 12) scale(.75)"/>
+<use xlink:href="#art-star" x="388" y="211" fill="url(#art-sun)"/>
+<use xlink:href="#art-star" x="66" y="208" fill="#3cc8a0"/>
+<circle cx="39" cy="136" r="4" fill="#34b38c"/>
+<circle cx="434" cy="174" r="5" fill="#ffc145"/>
+<circle cx="86" cy="176" r="4" fill="white"/>
+</g>
+</svg>
+</template>
+<section id="accessGate" aria-labelledby="gateHead">
+ <div class="welcome">
+  <div class="splash">
+   <div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>新东方之家<span>南京中心</span></div>
+   <div class="art"></div>
+  </div>
+  <div class="entry">
+   <form id="accessForm">
+    <h1 id="gateHead">内推素材库</h1>
+    <p class="intro">输入访问密码，查看项目海报和配套文案。</p>
+    <label for="accessPassword">访问密码</label>
+    <div class="password"><svg class="ico use-lock" aria-hidden="true"><use href="#i-lock"/></svg><input id="accessPassword" type="password" autocomplete="current-password" placeholder="请输入密码" required><button type="button" class="plain" aria-label="显示密码" id="reveal"><svg class="ico use-eye" aria-hidden="true"><use href="#i-eye"/></svg></button></div>
+    <div id="accessError" role="alert"></div>
+    <button type="submit" class="primary" id="accessSubmit">进入素材库 <svg class="ico use-go" aria-hidden="true"><use href="#i-go"/></svg></button>
+    <noscript>请启用 JavaScript 以查看素材库。</noscript>
+   </form>
+  </div>
+ </div>
+ <div class="gate-note">南京新东方大学生学习与发展中心　·　内部使用</div>
+</section>
+<div id="siteContent" hidden>
+ <header>
+  <div class="wrap top">
+   <div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>新东方之家<span>南京中心</span></div>
+   <nav id="views" aria-label="素材范围">
+    <button data-view="active" aria-pressed="true"><svg class="ico use-grid" aria-hidden="true"><use href="#i-grid"/></svg>素材库</button>
+    <button data-view="pins" aria-pressed="false"><svg class="ico use-pin" aria-hidden="true"><use href="#i-pin"/></svg>我的收藏</button>
+    <button data-view="past" aria-pressed="false"><svg class="ico use-archive" aria-hidden="true"><use href="#i-archive"/></svg>往期素材</button>
+   </nav>
+   <button id="siteLock" class="plain" aria-label="退出访问"><svg class="ico use-exit" aria-hidden="true"><use href="#i-exit"/></svg>退出</button>
+  </div>
+ </header>
+ <main class="wrap">
+  <div class="banner">
+   <div class="hero-text">
+    <h1 id="pageTitle">内推素材库</h1>
+    <div class="searchbox"><svg class="ico use-search" aria-hidden="true"><use href="#i-search"/></svg><input id="search" type="search" placeholder="搜索项目、班型或文案关键词" aria-label="搜索素材" autocomplete="off"><kbd>/</kbd><button class="plain" id="clear" aria-label="清除搜索" hidden><svg class="ico use-x" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+   </div>
+   <div class="art" aria-hidden="true"></div>
+  </div>
+  <div class="filterbar">
+   <div id="filters" role="group" aria-label="项目筛选"></div>
+   <label class="selectbox channel"><svg class="ico use-filter" aria-hidden="true"><use href="#i-filter"/></svg><span id="chanName">全部渠道</span><svg class="ico use-down" aria-hidden="true"><use href="#i-down"/></svg><select id="channel" aria-label="发布渠道"><option value="">全部渠道</option><option value="home">新东方之家</option><option value="parents">家长群</option><option value="moments">朋友圈</option></select></label>
+  </div>
+  <div class="summary"><h2 id="heading">全部素材</h2><span id="n" aria-live="polite"></span><div id="status"></div></div>
+  <div class="grid" id="grid"></div>
+  <section id="empty" hidden><svg class="ico use-search" aria-hidden="true"><use href="#i-search"/></svg><h2></h2><p></p><button class="secondary" id="reset">查看全部素材</button></section>
+ </main>
+ <button id="toTop" hidden aria-label="回到顶部"><svg class="ico use-back" aria-hidden="true"><use href="#i-back"/></svg></button>
+ <footer class="wrap">新东方之家内推素材库 · 南京中心<div>仅供内部使用，转发前请核对渠道和活动时间。</div></footer>
+</div>
+<dialog id="viewer" aria-label="素材详情"><button class="close plain" aria-label="关闭详情"><svg class="ico use-x" aria-hidden="true"><use href="#i-x"/></svg></button><div id="detail"></div></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script id="catalog" type="application/json">
+[
+ {
+  "id": "camp",
+  "name": "寒暑营年终特惠",
+  "groups": [
+   "28考研"
+  ],
+  "tags": "路费补贴 一口价 寒暑假",
+  "until": "2027-01-01T00:00:00+08:00",
+  "timed": true,
+  "versions": [
+   {
+    "key": "d4",
+    "slot": "12月28日",
+    "label": "4天",
+    "pic": "posters/camp-d4.webp",
+    "copy": {
+     "home": "🔥 28考研寒暑营年终特惠，倒计时4天！\n\n12月一口价已含路费补贴，较原价最高省8000元。身边有准备考研的大三老学员，欢迎老师们推荐给我，成功报名还有红包！🧧",
+     "parents": "孩子准备考研，寒暑假怎么安排？📚\n\n南京新东方28考研寒暑营年终优惠倒计时4天！12月一口价已含路费补贴，较原价最高省8000元。12月31日截止，欢迎私聊了解课程～",
+     "moments": "⏰ 28考研寒暑营年终特惠，倒计时4天！\n\n想用寒暑假集中复习？图里列了各科组合和南京校区，12月一口价已含路费补贴。私聊我，一起看看哪种组合适合你。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "d3",
+    "slot": "12月29日",
+    "label": "3天",
+    "pic": "posters/camp-d3.webp",
+    "copy": {
+     "home": "📣 28考研寒暑营年终优惠，仅剩3天！\n\n有没有在外地读大学、寒假回南京备考的老学员？12月一口价已含路费补贴，老师们可以把这张图转给他们，有需要欢迎推荐给我～",
+     "parents": "📚 28考研寒暑营优惠倒计时3天！\n\n孩子平时课多，可以考虑寒假打基础、暑假集中强化。想了解南京哪些校区上课、时间和学校放假安排能不能对上，欢迎私聊～",
+     "moments": "⏰ 28考研寒暑营年终特惠，倒计时3天！\n\n想用寒暑假集中复习？图里列了各科组合和南京校区，12月一口价已含路费补贴。私聊我，一起看看哪种组合适合你。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "d2",
+    "slot": "12月30日",
+    "label": "2天",
+    "pic": "posters/camp-d2.webp",
+    "copy": {
+     "home": "⏰ 28考研寒暑营年终优惠，明天截止！\n\n图中班型12月比1月最高少花3440元。欢迎老师们转发给有需要的老学员，你来推荐，我们跟进，成功报名享推荐奖励！🧧",
+     "parents": "28考研寒暑营优惠仅剩2天！\n\n图中各班型1月售价比12月一口价高1200～3440元。还在比较课程的家长，可以把孩子的报考方向发我，一起看看适合的科目组合和价格。",
+     "moments": "⏰ 28考研寒暑营年终特惠，倒计时2天！\n\n想用寒暑假集中复习？图里列了各科组合和南京校区，12月一口价已含路费补贴。私聊我，一起看看哪种组合适合你。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "d1",
+    "slot": "12月31日",
+    "label": "最后1天",
+    "pic": "posters/camp-d1.webp",
+    "copy": {
+     "home": "🔥 28考研寒暑营年终特惠，今天最后一天！\n\n12月一口价已含路费补贴，较原价最高省8000元。各位老师，欢迎推荐有寒暑假集训需求的老学员，成功报名拿跨年红包！🧧",
+     "parents": "⏰ 南京新东方28考研寒暑营优惠，今晚24点截止！\n\n12月一口价已含路费补贴，明天起图中班型最高涨3440元。想确认上课校区和科目费用的家长，记得今天联系我～",
+     "moments": "⏰ 28考研寒暑营年终特惠，今晚24点截止！\n\n想用寒暑假集中复习？图里列了各科组合和南京校区，12月一口价已含路费补贴。私聊我，一起看看哪种组合适合你。"
+    }
+   },
+   {
+    "key": "h9",
+    "slot": "12月31日 15:00",
+    "label": "9小时",
+    "pic": "posters/camp-h9.webp",
+    "copy": {
+     "home": "📢 28考研寒暑营年终优惠，最后9小时！\n\n英语政治班12月一口价25999元，比1月少1600元。老师们，欢迎转给有需要的老学员，今晚24点截止！",
+     "parents": "⏰ 28考研寒暑营优惠还剩9小时！\n\n英语数学班、政治数学班12月一口价都是30999元，已含路费补贴。今晚24点截止，想了解其他科目和上课地点，欢迎私聊。",
+     "moments": "⏰ 28考研寒暑营年终特惠，最后9小时！\n\n想用寒暑假集中复习？图里列了各科组合和南京校区，12月一口价已含路费补贴。私聊我，一起看看哪种组合适合你。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "h6",
+    "slot": "12月31日 18:00",
+    "label": "6小时",
+    "pic": "posters/camp-h6.webp",
+    "copy": {
+     "home": "🔥 28考研寒暑营优惠，最后6小时！\n\n英政数＋计算机班12月比1月少花3440元。老师们，有打算考计算机方向的老学员，记得提醒一下，今晚24点截止～",
+     "parents": "28考研寒暑营年终优惠，最后6小时！\n\n孩子打算利用寒暑假备考，选哪个校区更方便？海报底部列了南京各校区地址，可以私聊我核对开班安排。12月优惠今晚24点截止。",
+     "moments": "⏰ 28考研寒暑营年终特惠，最后6小时！\n\n想用寒暑假集中复习？图里列了各科组合和南京校区，12月一口价已含路费补贴。私聊我，一起看看哪种组合适合你。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "h3",
+    "slot": "12月31日 21:00",
+    "label": "3小时",
+    "pic": "posters/camp-h3.webp",
+    "copy": {
+     "home": "⏰ 28考研寒暑营优惠，最后3小时！\n\n今晚24点截止。老师们，如果还有老学员在问寒暑营，欢迎现在推荐给我，帮学生确认优惠，成功报名还有推荐红包！🧧",
+     "parents": "⏰ 28考研寒暑营年终优惠，最后3小时！\n\n12月一口价今晚24点截止。已经选好科目的家长，想再确认费用或报名流程，可以直接私聊我。提前祝大家新年快乐！🎉",
+     "moments": "⏰ 28考研寒暑营年终特惠，最后3小时！\n\n想用寒暑假集中复习？图里列了各科组合和南京校区，12月一口价已含路费补贴。私聊我，一起看看哪种组合适合你。\n\n优惠至12月31日24点。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "year",
+  "name": "全年集训营 · 3月营",
+  "groups": [
+   "28考研"
+  ],
+  "tags": "二战 年末优惠",
+  "until": "2027-01-01T00:00:00+08:00",
+  "timed": true,
+  "versions": [
+   {
+    "key": "d4",
+    "slot": "12月28日",
+    "label": "4天",
+    "pic": "posters/year-d4.webp",
+    "copy": {
+     "home": "🔥 28考研全年集训营，年末优惠倒计时4天！\n\n3月营比原价省6000元，二战学员最高省9000元。老师们，有准备28考研、考虑二战的老学员，欢迎推荐给我，成功报名享推荐红包！🧧",
+     "parents": "孩子一个人备考，很难坚持学习计划？📚\n\n南京新东方28考研全年集训营年末优惠倒计时4天！3月营较原价省6000元，二战最高省9000元。想了解日常安排，欢迎私聊～",
+     "moments": "⏰ 28考研全年集训营 · 3月营，倒计时4天！\n\n想找个地方专心备考？3月营12月优惠价比原价省6000元，二战学员最高省9000元。想看课程安排和报名条件，欢迎私聊。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "d3",
+    "slot": "12月29日",
+    "label": "3天",
+    "pic": "posters/year-d3.webp",
+    "copy": {
+     "home": "28考研全年集训营二战优惠，仅剩3天！\n\n初试刚结束，如果有老学员在考虑再考一年，可以把这张图转给他。3月营二战价比原价最高省9000元，推荐成功报名还有红包！🧧",
+     "parents": "📚 28考研全年集训营优惠倒计时3天！\n\n孩子在考虑集中备考，想先看看每天怎么上课、怎么自习？欢迎私聊了解3月营的学习环境和管理安排。二战学员还可以咨询专属优惠～",
+     "moments": "⏰ 28考研全年集训营 · 3月营，倒计时3天！\n\n想找个地方专心备考？3月营12月优惠价比原价省6000元，二战学员最高省9000元。想看课程安排和报名条件，欢迎私聊。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "d2",
+    "slot": "12月30日",
+    "label": "2天",
+    "pic": "posters/year-d2.webp",
+    "copy": {
+     "home": "⏰ 28考研全年集训营优惠，明天截止！\n\n3月营部分班型的1月售价，比12月二战优惠价高5000元。老师们，有二战打算的老学员欢迎推荐给我，我们会在24小时内反馈～",
+     "parents": "28考研全年集训营年末优惠，仅剩2天！\n\n图中3月营各班型的1月售价，比12月普通优惠价高2000元。考虑二战的家庭可以单独看二战价这一栏，具体条件欢迎私聊了解～",
+     "moments": "⏰ 28考研全年集训营 · 3月营，倒计时2天！\n\n想找个地方专心备考？3月营12月优惠价比原价省6000元，二战学员最高省9000元。想看课程安排和报名条件，欢迎私聊。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "d1",
+    "slot": "12月31日",
+    "label": "最后1天",
+    "pic": "posters/year-d1.webp",
+    "copy": {
+     "home": "🔥 28考研全年集训营年末优惠，今天最后一天！\n\n3月营较原价省6000元，二战最高省9000元。老师们，记得提醒正在考虑集训的老学员，推荐成功报名还有跨年红包！🧧",
+     "parents": "⏰ 28考研全年集训营优惠，今晚24点截止！\n\n南京新东方3月营较原价省6000元，二战最高省9000元。明天起执行1月价格，有意向的家长可以今天找我核对科目和费用。",
+     "moments": "⏰ 28考研全年集训营 · 3月营，今晚24点截止！\n\n想找个地方专心备考？3月营12月优惠价比原价省6000元，二战学员最高省9000元。想看课程安排和报名条件，欢迎私聊。"
+    }
+   },
+   {
+    "key": "h9",
+    "slot": "12月31日 15:00",
+    "label": "9小时",
+    "pic": "posters/year-h9.webp",
+    "copy": {
+     "home": "📣 28考研全年集训营年末优惠，最后9小时！\n\n老师们，手里还有咨询3月营的老学员吗？普通优惠价和二战价都在图里，欢迎推荐给我，今晚24点截止！",
+     "parents": "⏰ 28考研全年集训营优惠还剩9小时！\n\n以3月营英语政治班为例，12月优惠价61999元，二战价60999元，1月售价63999元。今晚24点截止，其他科目组合也可以私聊问我。",
+     "moments": "⏰ 28考研全年集训营 · 3月营，最后9小时！\n\n想找个地方专心备考？3月营12月优惠价比原价省6000元，二战学员最高省9000元。想看课程安排和报名条件，欢迎私聊。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "h6",
+    "slot": "12月31日 18:00",
+    "label": "6小时",
+    "pic": "posters/year-h6.webp",
+    "copy": {
+     "home": "🔥 28考研全年集训营优惠，最后6小时！\n\n3月营二战价较原价最高省9000元，今晚24点截止。老师们，欢迎把这张图转给正在考虑再考一年的老学员，推荐成功报名享奖励！🧧",
+     "parents": "28考研全年集训营优惠，最后6小时！\n\n3月营12月优惠今晚24点结束。孩子选好了科目，还想确认二战优惠是否适用？可以私聊我，帮您核对对应的报名价格。",
+     "moments": "⏰ 28考研全年集训营 · 3月营，最后6小时！\n\n想找个地方专心备考？3月营12月优惠价比原价省6000元，二战学员最高省9000元。想看课程安排和报名条件，欢迎私聊。\n\n优惠至12月31日24点。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "plan",
+  "name": "无忧计划年终9折",
+  "groups": [
+   "28考研"
+  ],
+  "tags": "早报 12月价 九折",
+  "until": "2027-01-01T00:00:00+08:00",
+  "timed": true,
+  "versions": [
+   {
+    "key": "d4",
+    "slot": "12月28日",
+    "label": "4天",
+    "pic": "posters/plan-d4.webp",
+    "copy": {
+     "home": "🔥 28考研无忧计划年终9折，倒计时4天！\n\n老师们，以前教过的学生，是不是已经读大三了？有考研打算的老学员，欢迎推荐给我，成功报名还有推荐红包！🧧",
+     "parents": "📚 家有大三学生，准备考研的家长看过来！\n\n南京新东方28考研无忧计划年终9折，倒计时4天。图中班型1月起最高涨1000元，想了解孩子适合哪一班，欢迎私聊～",
+     "moments": "⏰ 28考研无忧计划年终9折，倒计时4天！\n\n想知道自己的报考科目怎么搭配？图中班型12月比1月少花460～1000元。发我你的目标专业，一起核对科目和费用。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "d3",
+    "slot": "12月29日",
+    "label": "3天",
+    "pic": "posters/plan-d3.webp",
+    "copy": {
+     "home": "⏰ 28考研无忧计划9折仅剩3天！\n\n同样的英政数＋计算机班，12月比1月少花1000元。欢迎老师们转发给有需要的老学员，推荐成功报名还有奖励！🧧",
+     "parents": "28考研无忧计划年终9折，仅剩3天！\n\n12月和1月报名，学费差多少？英政班差460元，英语管综班差600元。其他班型也在图里，想核对报考科目可以私聊我～",
+     "moments": "⏰ 28考研无忧计划年终9折，倒计时3天！\n\n想知道自己的报考科目怎么搭配？图中班型12月比1月少花460～1000元。发我你的目标专业，一起核对科目和费用。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "d2",
+    "slot": "12月30日",
+    "label": "2天",
+    "pic": "posters/plan-d2.webp",
+    "copy": {
+     "home": "📢 28考研无忧计划9折，明天就截止啦！\n\n老师们，身边有正在选考研班的老学员，记得提醒一下。你来推荐，我们跟进，24小时内反馈，成功报名享推荐红包！🧧",
+     "parents": "⏰ 28考研无忧计划9折倒计时2天！\n\n图中班型1月早报价比12月高460～1000元。还在比较课程的家长，可以把孩子想考的专业发我，一起看看对应的班型和费用。",
+     "moments": "⏰ 28考研无忧计划年终9折，倒计时2天！\n\n想知道自己的报考科目怎么搭配？图中班型12月比1月少花460～1000元。发我你的目标专业，一起核对科目和费用。\n\n优惠至12月31日24点。"
+    }
+   },
+   {
+    "key": "d1",
+    "slot": "12月31日",
+    "label": "今晚截止",
+    "pic": "posters/plan-d1.webp",
+    "copy": {
+     "home": "🔥 28考研无忧计划年终9折，今晚24点截止！\n\n还有老学员在问考研课程吗？欢迎老师们今天推荐给我，帮学生赶上12月优惠，成功报名还能拿跨年红包～🧧",
+     "parents": "⏰ 28考研无忧计划9折，今晚24点截止！\n\n明天起执行1月早报价，图中班型最高涨1000元。有报名打算的家长，记得今天找我确认科目和费用。提前祝大家新年快乐！🎉",
+     "moments": "⏰ 28考研无忧计划年终9折，今晚24点截止！\n\n想知道自己的报考科目怎么搭配？图中班型12月比1月少花460～1000元。发我你的目标专业，一起核对科目和费用。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item0",
+  "name": "四六级寒假班",
+  "groups": [
+   "四六级"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "cet-winter-class-1225.png",
+    "thumb": "cet-winter-class-1225.preview.webp",
+    "copy": {
+     "home": "老学员放寒假啦，英语学习也别忘了新东方！📚\n\n四级打基础、六级冲高分，南京新东方寒假班招生中！\n\n欢迎各位老师转发朋友圈，有需求的老学员推荐给我，成功报名还有红包拿～🧧",
+     "parents": "孩子上大学后的第一个寒假，英语怎么安排？📚\n\n准备四级、冲刺六级，寒假正是集中提升英语的好机会！\n\n南京新东方四六级寒假班招生中，想了解孩子适合什么班型的家长，可以私聊我哦～💚",
+     "moments": "🎧 听力还在想上一题，下一题已经读完了？\n\n南京新东方四六级寒假班来啦！\n四级打基础，六级冲高分，欢迎私聊了解课程安排～💚"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item1",
+  "name": "复试调剂早鸟优惠",
+  "groups": [
+   "27考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-earlybird-campus-1225.png",
+    "thumb": "graduate-earlybird-campus-1225.preview.webp",
+    "copy": {
+     "home": "初试结束一周啦，复试推荐正当时！🎓\n\n复试、调剂早鸟优惠最高立省2000元，12月31日截止！\n\n各位老师身边有考研的老学员，欢迎推荐给我，24小时内反馈，成功报名享推荐奖励！🧧",
+     "parents": "考研初试结束，家长们可以提前了解复试和调剂啦！🎓\n\n趁着等待成绩的这段时间，提前做好准备，出分后也能更加从容。\n\n🔥 新东方复试调剂早鸟优惠最高立省2000元，12月31日截止，有需要的家长欢迎私聊咨询～",
+     "moments": "🔥 27考研复试、调剂早鸟优惠倒计时！\n\n复试尊享定制班立省600元，普通院校调剂服务立省2000元！\n\n⏰ 12月31日截止，私聊我了解详情～"
+    }
+   }
+  ],
+  "until": "2027-01-01T00:00:00+08:00",
+  "tip": "复试尊享定制班省600元，普通院校调剂省2000元。优惠至2026年12月31日。"
+ },
+ {
+  "id": "item2",
+  "name": "年末老学员推荐红包",
+  "groups": [
+   "内推奖励",
+   "28考研",
+   "27考研",
+   "四六级",
+   "专转本"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "referral-red-packet-1225.png",
+    "thumb": "referral-red-packet-1225.preview.webp",
+    "copy": {
+     "home": "🧧 年底了，给各位老师送波红包！\n\n以前教过的学生，现在是不是都上大学啦？\n\n四六级、考研、专转本，有学习需求的老学员欢迎推荐给我！\n\n你来推荐，我来跟进，24小时内反馈，成功报名还有红包拿！"
+    }
+   }
+  ],
+  "until": "2027-01-01T00:00:00+08:00",
+  "internal": true
+ },
+ {
+  "id": "item9",
+  "name": "复试调剂决胜计划",
+  "groups": [
+   "27考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "早鸟海报",
+    "pic": "graduate-earlybird-1223.webp",
+    "copy": {
+     "home": "🎓 27考研复试、调剂「决胜计划」来了！\n\n老学员想练面试、改简历，或者想了解调剂怎么选学校，欢迎推荐给南京新东方！\n\n12月31日前，部分课程最高立省2000元。我们24小时内反馈，学员成功报名，推荐老师有奖励🧧",
+     "parents": "初试结束了，孩子想准备复试，从哪儿开始？\n\n可以先看看目标院校往年的复试要求，再试着做一次自我介绍。需要模拟面试或调剂指导，欢迎私聊了解南京新东方「决胜计划」💚\n\n部分课程早鸟优惠截至12月31日，最高立省2000元。",
+     "moments": "🎓 27考研复试／调剂「决胜计划」开启啦！\n\n想练面试、改简历，或是理一理调剂思路？欢迎私聊，聊聊你的目标院校和备考情况。\n\n🎁 12月31日前，部分课程早鸟优惠最高立省2000元！"
+    }
+   },
+   {
+    "key": "p1",
+    "label": "课程详情",
+    "pic": "graduate-offer-details-1223.webp",
+    "copy": {
+     "home": "🎓 27考研复试、调剂「决胜计划」来了！\n\n老学员想练面试、改简历，或者想了解调剂怎么选学校，欢迎推荐给南京新东方！\n\n12月31日前，部分课程最高立省2000元。我们24小时内反馈，学员成功报名，推荐老师有奖励🧧",
+     "parents": "初试结束了，孩子想准备复试，从哪儿开始？\n\n可以先看看目标院校往年的复试要求，再试着做一次自我介绍。需要模拟面试或调剂指导，欢迎私聊了解南京新东方「决胜计划」💚\n\n部分课程早鸟优惠截至12月31日，最高立省2000元。",
+     "moments": "🎓 27考研复试／调剂「决胜计划」开启啦！\n\n想练面试、改简历，或是理一理调剂思路？欢迎私聊，聊聊你的目标院校和备考情况。\n\n🎁 12月31日前，部分课程早鸟优惠最高立省2000元！"
+    }
+   }
+  ],
+  "until": "2027-01-01T00:00:00+08:00",
+  "tip": "早鸟优惠至2026年12月31日，各课程优惠见海报。"
+ },
+ {
+  "id": "item12",
+  "name": "28考研备考时间表",
+  "groups": [
+   "28考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-roadmap-1225.jpg",
+    "copy": {
+     "home": "28考研重要节点，一张图看懂！📚\n\n院校还没定，第一轮复习怎么排？给准备28考研的同学整理了一张备考时间表，老师们可以转发朋友圈。\n\n有老学员想聊择校和复习安排，欢迎推荐给我～",
+     "parents": "孩子准备28考研，这个寒假可以先做什么？\n\n先挑两三所感兴趣的学校，看看专业方向和考试科目，再安排第一轮复习。\n\n这张图可以留着和孩子一起看。关于择校、备考，欢迎随时找我聊聊～"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item11",
+  "name": "初试后，下一步怎么选？",
+  "groups": [
+   "27考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "学生版",
+    "pic": "graduate-next-1220.jpg",
+    "copy": {
+     "home": "考研初试结束，接下来该做什么？\n\n“老师，我要不要现在就准备复试？”\n\n如果老学员也在纠结复试、调剂或二战，老师们可以把学生版发到朋友圈。有需要的同学，欢迎推荐给我～",
+     "moments": "考研初试结束，接下来该做什么？\n\n先好好休息。对初试有把握，可以提前了解复试要求。拿不准，就一起看看调剂信息。就算发挥不理想，也不用急着决定要不要二战。\n\n想聊聊自己的情况，随时来找我～"
+    }
+   },
+   {
+    "key": "p1",
+    "label": "家长版",
+    "pic": "graduate-next-parents-1220.jpg",
+    "copy": {
+     "parents": "考研初试结束，家长能做些什么？\n\n孩子想聊，就先听听他的感受。准备复试，可以陪他查查院校要求。想再考一年，也可以等他休息好了再一起商量。\n\n关于复试、调剂或二战规划，欢迎私聊💚"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item17",
+  "name": "四级没过，能考研吗？",
+  "groups": [
+   "四六级",
+   "28考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "cet4-graduate-1222.jpg",
+    "copy": {
+     "home": "四级还没过，能考研吗？🤔\n\n四六级刚考完，考研也刚结束，相信不少大学生都有这个疑问。\n\n答案是一般可以！具体还要看目标院校的招生要求。\n\n各位老师可以转发朋友圈，有四六级、考研需求的老学员，欢迎推荐给我～🧧",
+     "parents": "四级还没过，能考研吗？🤔\n\n四六级和考研刚刚结束，不少家长可能也有这个疑问。\n\n一般来说，四级没过也可以考研，但英语基础还是要趁早打好！\n\n寒假将至，孩子的四六级和考研英语该如何规划？欢迎家长们私聊咨询～💚"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item8",
+  "name": "大学生寒假成长规划",
+  "groups": [
+   "大学规划"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "winter-plan-1225.jpg",
+    "copy": {
+     "home": "大学生的寒假，怎么安排？❄️\n\n以前教过的学生，有人正忙着第一次期末考，有人已经在挑考研院校了。\n\n给大一到大四各列了两件小事，老师们可以转发朋友圈。老学员想聊四六级、考研规划，也欢迎介绍给我～",
+     "parents": "寒假快到了，孩子最想做哪件事？\n\n大一的孩子可以翻翻期末成绩单，挑一门想补的课。打算考研的，可以先看看心仪的学校考哪几科。\n\n这张图按年级列了建议，挑一两件适合孩子的就好。想一起商量寒假计划，欢迎私聊💚",
+     "moments": "大学生的寒假，怎么安排？❄️\n\n想过四级、选考研院校，还是准备第一份实习简历？大一到大四的寒假小清单整理好了，选一两件想做的，剩下的时间好好放假～"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item10",
+  "name": "朋友圈里的老学员",
+  "groups": [
+   "内推奖励",
+   "28考研",
+   "27考研",
+   "四六级",
+   "专转本"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "referral-moments-1225.jpg",
+    "copy": {
+     "home": "老师，您的朋友圈里藏着多少大学生？👀\n\n翻翻朋友圈，当年坐第一排的小朋友，是不是都快考研了？\n\n身边有准备四六级、考研、专转本的同学，欢迎推荐给南京中心～\n🧧 24小时内反馈，成功报名享推荐奖励！"
+    }
+   }
+  ],
+  "internal": true
+ },
+ {
+  "id": "item18",
+  "name": "考研老学员常见咨询",
+  "groups": [
+   "内推奖励",
+   "27考研",
+   "28考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-referral-chat-1221.webp",
+    "copy": {
+     "home": "老师们，最近有没有收到老学员这样的消息？👀\n\n复试、调剂、二战、28考研备考……这些问题都可以交给我们！\n\n🧧 欢迎私聊推荐，24小时内反馈，成功报名还有推荐红包拿！"
+    }
+   }
+  ],
+  "internal": true
+ },
+ {
+  "id": "item20",
+  "name": "复试、调剂与二战推荐",
+  "groups": [
+   "内推奖励",
+   "27考研",
+   "28考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-reward-1220-v2.jpg",
+    "copy": {
+     "home": "初试考完了，复试怎么准备？调剂要提前看吗？\n\n各位老师，老学员问到这些，欢迎推荐给我～\n想聊聊二战、准备28考研，或是大一大二想提前规划的同学，我们也能帮忙！\n\n南京中心24小时内反馈，学员成功报名，推荐老师有红包拿🧧"
+    }
+   }
+  ],
+  "internal": true
+ },
+ {
+  "id": "item21",
+  "name": "28考研，正式接棒！",
+  "groups": [
+   "28考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-relay-1220.jpg",
+    "copy": {
+     "home": "🎓 27考研交卷，28考研正式接棒！\n\n各位老师，曾经教过的学生是不是也大三了？👀\n\n欢迎转发朋友圈，有考研需求的老学员推荐给我，成功报名还有推荐红包哦～🧧",
+     "parents": "🎓 27考研落幕，28考研正式接棒！\n\n明年的今天，就轮到咱们大三的孩子啦！\n\n这个寒假，选好院校、摸清基础、做好规划。关于考研择校和备考安排，欢迎随时私聊我～💚"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item27",
+  "name": "寒假课程与升学规划",
+  "groups": [
+   "大学规划",
+   "专转本",
+   "四六级",
+   "28考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "winter-study-guide-1214.jpg",
+    "copy": {
+     "home": "上了大学，寒假还能找新东方！❄️\n\n考研、专转本、四六级，大学阶段的学习，我们也能接力！\n\n各位老师，身边有相关需求的老学员，欢迎推荐给南京中心，成功推荐报名还有红包拿哦～🧧\n\n#大学事业部",
+     "parents": "❄️ 大学生的寒假，怎么安排更有收获？\n\n📚 考研｜提前打好基础\n🎓 专转本｜寒假集中提升\n📝 四六级｜备战下一考季\n\n寒假是休息调整的好时机，也是查漏补缺、自我提升的好机会！\n\n各位家长，如果孩子有寒假学习需求，欢迎私信我，一起做好学习规划～💚"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item28",
+  "name": "大几开始准备考研？",
+  "groups": [
+   "28考研",
+   "大学规划"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-study-plan-1214.jpg",
+    "copy": {
+     "home": "大几开始准备考研，才不算晚？🤔\n\n大一太早？大三太晚？其实每个阶段都有不同的准备重点。\n\n整理了一份考研规划攻略，各位老师可以收藏转发～\n\n身边有想考研的老学员，欢迎推荐给南京中心，还有专属推荐奖励哦！🧧\n\n#大学事业部 #考研",
+     "parents": "🎓 孩子大几开始准备考研比较合适？\n\n大一打基础，大二定方向，大三系统备考，大四冲刺。\n\n考研不必过早焦虑，但提前规划，才能更加从容！\n\n各位家长，如果孩子有考研意向，或对院校选择、备考规划有疑问，欢迎随时私信我交流～💚"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item29",
+  "name": "四六级老学员推荐奖励",
+  "groups": [
+   "内推奖励",
+   "四六级"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "cet-referral-reward-1213.jpg",
+    "copy": {
+     "home": "🧧 四六级考完啦，各位老师的推荐红包也来啦！\n\n以前教过的学生，有四六级再战、六级进阶、考研备考需求的，欢迎推荐给我！\n📍南京新东方大学事业部\n🤝 你来推荐，我们跟进，24h内反馈\n🧧 成功推荐报名，还有专属推荐奖励！\n老学员的成长，我们一起接力～"
+    }
+   }
+  ],
+  "internal": true
+ },
+ {
+  "id": "item30",
+  "name": "四六级考后学习规划",
+  "groups": [
+   "四六级"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "cet-study-plan-1213.jpg",
+    "copy": {
+     "parents": "📚 四六级考完，孩子下一步怎么规划？\n\n发挥不理想 👉 寒假集中提升\n感觉四级稳了 👉 提前备考六级\n有升学计划 👉 提前规划考研英语\n\n成绩还没公布，但学习规划可以提前做好！\n各位家长，如果不知道孩子下一阶段该如何安排，欢迎私信我，一起帮孩子做好学习规划～💚"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item19",
+  "name": "孩子是哪一届考研人？",
+  "groups": [
+   "大学规划",
+   "28考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-year-guide-1221.jpg",
+    "copy": {
+     "home": "🎓 27考研刚结束，30考研的同学已经大一了！\n\n各位老师，曾经教过的学生现在都大几啦？👀\n\n欢迎转发朋友圈，有四六级、考研、保研规划需求的老学员，欢迎推荐给我，还有推荐红包哦～🧧",
+     "parents": "27考研刚刚落幕，您知道孩子是哪一届考研人吗？🤔\n\n大一对应30考研，大二对应29考研，大三对应28考研。\n\n备考不必着急，但规划可以早一点！关于孩子的四六级、考研、保研规划，欢迎随时私聊我～💚"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item16",
+  "name": "大学第一次期末考",
+  "groups": [
+   "大学规划"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "freshman-finals-1222.jpg",
+    "copy": {
+     "home": "一转眼，曾经教过的学生都要迎来大学第一次期末考了！📚\n\n大学可不能只求60分万岁，绩点还关系到奖学金、转专业、保研等。\n\n各位老师可以转发朋友圈，提醒一下咱们的老学员～\n\n有四六级、考研等学习需求的，也欢迎推荐给我哦！🧧",
+     "parents": "大学第一次期末考，比想象中更重要！📚\n\n大学可不能只求60分及格啦！绩点还可能影响奖学金、转专业、保研等。\n\n趁着期末季，提醒孩子认真备考，给大学四年开个好头～\n\n有大学学习规划方面的问题，欢迎随时找我聊聊💚"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item5",
+  "name": "大学总评成绩怎么算？",
+  "groups": [
+   "大学规划"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "finals-grade-1226.jpg",
+    "thumb": "finals-grade-1226.preview.webp",
+    "copy": {
+     "parents": "期末考了90分，总评怎么才84分？🤔\n\n假如平时成绩占四成、期末占六成，平时拿了75分，算下来正好84分。每门课的占比可能不同，提醒孩子翻翻课程大纲，心里就有数啦～"
+    }
+   }
+  ]
+ },
+ {
+  "id": "item6",
+  "name": "老学员推荐 · 校园回忆",
+  "groups": [
+   "内推奖励",
+   "28考研",
+   "四六级",
+   "专转本"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "referral-alumni-1227.jpg",
+    "thumb": "referral-alumni-1227.preview.webp",
+    "copy": {
+     "home": "2026年最后一个周末，翻翻朋友圈，当年还在问你高考题的学生，是不是已经在挑考研院校了？💚\n\n老学员想咨询四六级、考研或专转本，欢迎推荐给我。南京中心24小时内反馈，成功报名有推荐红包🧧"
+    }
+   }
+  ],
+  "until": "2026-12-28T00:00:00+08:00",
+  "internal": true
+ },
+ {
+  "id": "item7",
+  "name": "复试准备清单",
+  "groups": [
+   "27考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-checklist-1227.jpg",
+    "thumb": "graduate-checklist-1227.preview.webp",
+    "copy": {
+     "parents": "考研初试结束一周啦，想准备复试的同学，可以先查查目标院校往年考什么。\n\n孩子还在大一的，也可以趁期末把做过的课程项目存好，以后写简历就有素材了。想聊聊复试准备，欢迎私聊💚"
+    }
+   }
+  ],
+  "until": "2026-12-28T00:00:00+08:00"
+ },
+ {
+  "id": "item13",
+  "name": "估分与复试调剂直播",
+  "groups": [
+   "27考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-live-1223.webp",
+    "copy": {
+     "home": "【已结束】12月23日 · 27考研估分与复试调剂规划直播\n\n12月23日18:00—19:00，马老师在抖音「南京新东方考研辅导」直播间分享考研估分、复试时间线和调剂流程。\n\n如果还有同学想了解复试、调剂怎么准备，欢迎私聊交流。"
+    }
+   }
+  ],
+  "archive": true,
+  "tip": "直播已结束，原海报仅供留存。"
+ },
+ {
+  "id": "item14",
+  "name": "初试考前提醒",
+  "groups": [
+   "27考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "学生版",
+    "pic": "graduate-before-1217.jpg",
+    "copy": {
+     "home": "27考研考前提醒｜证件、路线、考试用品\n\n考前帮老学员再对一遍清单吧。准考证、身份证和考点允许携带的文具都带齐了吗？记得提前看好路线，给自己留足时间。祝大家考试顺利！🍀"
+    }
+   },
+   {
+    "key": "p1",
+    "label": "家长版",
+    "pic": "graduate-before-parents-1217.jpg",
+    "copy": {
+     "parents": "27考研考前，家长可以帮孩子做些什么？\n\n一起确认好证件和出行路线，吃点熟悉的饭菜，听听孩子想说的话。一句“辛苦了，早点休息”，就很暖心。💚"
+    }
+   }
+  ],
+  "archive": true,
+  "tip": "2026年12月19日考前素材，已过期，仅供留存。"
+ },
+ {
+  "id": "item22",
+  "name": "考研第一天结束后",
+  "groups": [
+   "27考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-evening-1219.jpg",
+    "copy": {
+     "home": "考研第一天结束啦！💚\n\n各位老师，记得给正在考研的老学员打打气～\n\n考完一科，放下一科。\n真正决定结果的，还有明天的你！🍀",
+     "parents": "考研第一天，孩子们辛苦啦！\n\n今晚少问一句“考得怎么样”，多说一句“今天辛苦了”。❤️\n\n好好吃饭，早点休息，明天继续加油！愿所有努力都有回报。"
+    }
+   }
+  ],
+  "archive": true
+ },
+ {
+  "id": "item23",
+  "name": "考研开考，大三怎么准备？",
+  "groups": [
+   "28考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-comic-1219.jpg",
+    "copy": {
+     "home": "考研开考了，大三的同学突然坐不住了！😂\n\n明年的今天就轮到自己啦！\n\n各位老师可以转发朋友圈，身边有考研需求的老学员欢迎推荐给我，成功报名还有推荐红包哦～🧧",
+     "parents": "大四忙考试，大三开始慌，大二在观望，大一还在忙四级😂\n\n您家孩子的考研进度到哪一步了？\n\n关于考研择校、专业选择、备考规划，欢迎随时私聊我～💚"
+    }
+   }
+  ],
+  "archive": true
+ },
+ {
+  "id": "item24",
+  "name": "考前必带清单",
+  "groups": [
+   "27考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-checklist-1218.jpg",
+    "copy": {
+     "home": "明天就要考研啦！📝\n\n各位老师，别忘了给曾经教过的考研学子送上一份考前提醒～\n\n带好证件，早点休息，从容赴考！\n\n祝所有考研人一战成硕，我们岸上见！💚",
+     "parents": "明天考研，今晚记得和孩子一起核对考前清单，备齐证件和文具，早点休息。\n\n少一点焦虑，多一点鼓励。\n\n愿孩子们从容应考，顺利上岸！🍀"
+    }
+   }
+  ],
+  "archive": true
+ },
+ {
+  "id": "item25",
+  "name": "考研前夜送好运",
+  "groups": [
+   "27考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-blessing-1218-v2.webp",
+    "copy": {
+     "home": "明天考研，给考研人送点好运🍀\n\n邀请各位老师一起转发朋友圈，为考研学子送上祝福！\n\n祝大家考的全会，写的全对！\n一战成硕，成功上岸！💚",
+     "parents": "明天就是考研初试啦！\n\n孩子们辛苦了，家长们也辛苦了❤️\n\n今晚少一点叮嘱，多一点鼓励。\n祝孩子们从容应考，超常发挥，一战成硕！🍀"
+    }
+   }
+  ],
+  "archive": true
+ },
+ {
+  "id": "item26",
+  "name": "考研接力 · 寒假备考",
+  "groups": [
+   "28考研"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "graduate-relay-1216.jpg",
+    "copy": {
+     "home": "27考研即将开考，28考研的同学也该接棒啦！🎓\n\n择校、专业选择、寒假备考，现在就可以提前规划。\n\n各位老师，身边有考研意向的老学员，欢迎推荐给南京中心，成功报名还有推荐红包哦～🧧",
+     "parents": "🎓 27考研即将开考，28考研的孩子也该准备起来啦！\n\n考研是一场长跑，提前了解院校专业、打好学科基础、做好寒假学习规划，未来备考才能更加从容。\n\n各位家长，如果孩子有考研意向，欢迎私信我，一起为孩子做好升学规划！💚"
+    }
+   }
+  ],
+  "archive": true
+ },
+ {
+  "id": "item31",
+  "name": "四六级考前祝福",
+  "groups": [
+   "四六级"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "cet-blessing-1211.jpg",
+    "copy": {
+     "home": "明天四六级，接好运啦！🍀\n\n愿所有参加四六级考试的同学：\n听力全听懂，阅读全看懂，\n翻译下笔顺，作文有思路！\n祝大家超常发挥，顺利过级！\n\n（12月11日考前祝福素材）"
+    }
+   }
+  ],
+  "archive": true
+ },
+ {
+  "id": "item32",
+  "name": "大学四年考证攻略",
+  "groups": [
+   "大学规划",
+   "四六级"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "内腿3_画板 1.jpg",
+    "copy": {
+     "home": "大学除了四六级，还有哪些考试值得准备？🤔\n\n这周六四六级开考，但大学四年可不只有四六级！\n考研、计算机二级、教资……什么时候考、怎么选？这份考证攻略建议收藏！\n各位老师可以转给已经上大学的老学员，有学习需求也欢迎随时找我哦～💚"
+    }
+   }
+  ],
+  "archive": true
+ },
+ {
+  "id": "item33",
+  "name": "四六级考后48小时推荐",
+  "groups": [
+   "内推奖励",
+   "四六级"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "内腿3-02.jpg",
+    "copy": {
+     "home": "🔥 四六级考后48小时，推荐黄金期！\n\n这周六四六级开考，考后正是了解老学员学习需求的好时机！\n四六级再战、六级进阶、考研规划，有需求的学员欢迎推荐给我～\n🧧 你来推荐，我们跟进，24h内反馈，还有推荐红包拿！"
+    }
+   }
+  ],
+  "archive": true,
+  "internal": true
+ },
+ {
+  "id": "item34",
+  "name": "四六级考前资料",
+  "groups": [
+   "四六级"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "cet-prediction-1209.png",
+    "copy": {
+     "home": "距离四六级还有3天，偷偷给大家塞点干货！🤫\n\n这两天我们大学事业部的老师们还在忙着整理考前资料，四级、六级的作文和翻译预测都准备好啦！\n\n各位老师，如果以前教过的学生这周六要考四六级，可以来找我拿一份资料，给他们送个考前小助攻～\n\n万一刚好复习到了呢！哈哈哈。\n\n祝所有参加四六级考试的小朋友们顺利过级！🍀\n\n#大学事业部 #四六级 #干货分享"
+    }
+   }
+  ],
+  "archive": true
+ },
+ {
+  "id": "item36",
+  "name": "双十二大学生福利",
+  "groups": [
+   "28考研",
+   "四六级",
+   "专转本"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "双十二大学生专属福利大促 (1).png",
+    "copy": {
+     "home": "🎓 上了大学，学习还找新东方！\n\n🔥 双十二大学生专属福利来啦！\n\n📚 考研｜报名立减500元，到店抽惊喜大礼\n\n🎁 专转本｜报名立减400~600元，丰厚报名好礼等你拿\n\n📝 四六级｜考前备考资料免费领，寒假课程预约开启\n\n✨ 星巴克、徕芬吹风机、野兽派毛毯、小米护眼仪等惊喜好礼，等你解锁！\n\n从高中到大学，从升学到成长，新东方一路相伴！"
+    }
+   }
+  ],
+  "archive": true
+ },
+ {
+  "id": "item37",
+  "name": "四六级考前提醒",
+  "groups": [
+   "四六级"
+  ],
+  "versions": [
+   {
+    "key": "p0",
+    "label": "海报",
+    "pic": "内续物料四六级考前提醒.jpg",
+    "copy": {
+     "home": "以前教过的小朋友，现在都开始考四六级了吧！🥹\n\n这周六（12月12日）就是四六级考试啦！\n\n各位老师，如果还和以前的学生保持着联系，别忘了提醒他们带好准考证、身份证、耳机和考试文具哦～\n\n我们大学事业部也整理了一份考前作文、翻译预测押题资料，有需要的老师可以直接私信我，免费领取，转送给自己的老学员！\n\n从高中到大学，毕业了也别忘了给他们加加油呀！💚\n\n#大学事业部 #四六级 #教育有温度"
+    }
+   }
+  ],
+  "archive": true
+ }
+]
+</script>
+<script id="logic">
+function archived(item,now=Date.now()){
+  return !!(item.archive || item.until && now>=Date.parse(item.until));
+}
+function defaultKey(item,now=Date.now()){
+  if(!item.timed)return item.versions[0].key;
+  const left=Date.parse(item.until)-now;
+  if(left<=0)return item.versions[0].key;
+  const day=Math.min(4,Math.ceil(left/86400000));
+  if(day>1 || left>9*3600000)return 'd'+day;
+  const key='h'+3*Math.ceil(left/10800000);
+  return item.versions.some(v=>v.key===key)?key:'d1';
+}
+
+</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const catalog=JSON.parse($('catalog').textContent);
+const projects=['全部项目','28考研','27考研','四六级','专转本','大学规划','内推奖励'];
+const channels={home:'新东方之家',parents:'家长群',moments:'朋友圈'};
+const pageNames={active:'内推素材库',pins:'我的收藏',past:'往期素材'};
+const state={page:'active',group:projects[0],channel:'',choices:{},medium:{},current:null};
+const pinsKey='xdf-nj-pinned-v1';
+let pins=new Set(),timer;
+let clock=Date.now();
+const esc=x=>String(x).replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
+const icon=name=>'<svg aria-hidden="true" class="ico use-'+name+'"><use href="#i-'+name+'"/></svg>';
+const normalize=s=>s.toLowerCase().replace(/\s+/g,'');
+const art=$('illustration').content.firstElementChild;
+const dataByID=new Map(catalog.map(i=>[i.id,i]));
+const dates=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'numeric',day:'numeric'});
+function saved(){
+ try{const s=JSON.parse(localStorage.getItem(pinsKey)||'[]');if(Array.isArray(s))pins=new Set(s.filter(id=>dataByID.has(id)))}catch{}
+}
+function notify(message){
+ const box=$('toast');
+ clearTimeout(timer);
+ ($('viewer').open?$('viewer'):document.body).appendChild(box);
+ box.innerHTML=icon('check')+esc(message);box.hidden=false;
+ timer=setTimeout(()=>box.hidden=true,1900);
+}
+function canShare(i,c){
+ return !c || (!i.internal||c==='home') && i.versions.some(v=>v.copy[c]);
+}
+function target(i){
+ const list=i.versions;
+ const ch=state.channel||state.medium[i.id];
+ const key=state.choices[i.id]||defaultKey(i,clock);
+ const v=list.find(v=>v.key===key && (!ch||v.copy[ch])) || list.find(v=>v.copy[ch]) || list[0];
+ const c=ch && v.copy[ch]?ch:Object.keys(v.copy)[0];
+ return {v,c};
+}
+function matches(i,q){
+ if(state.page==='pins'?!pins.has(i.id):(state.page==='past')!==archived(i,clock))return false;
+ if(state.group!==projects[0] && !i.groups.includes(state.group))return false;
+ if(!canShare(i,state.channel))return false;
+ if(!q)return true;
+ const fields=[i.name,...i.groups,i.tags,i.internal?'仅供内部推荐':'',i.tip];
+ for(const v of i.versions){
+  if(state.channel&&!v.copy[state.channel]) continue;
+  fields.push(v.label,v.slot);
+  for(const [c,str] of Object.entries(v.copy))if(!state.channel || state.channel===c)fields.push(channels[c],str);
+ }
+ const hay=normalize(fields.join(' '));
+ return q.split(/\s+/).every(part=>hay.includes(normalize(part)));
+}
+function label(i,v){
+ return i.timed&&v.key!=='d1'?'倒计时 '+v.label:v.label;
+}
+function option(i,v){
+ if(!i.timed)return v.label;
+ const current=!archived(i,clock)&&v.key===defaultKey(i,clock)?'  ·  当前':'';
+ return v.slot+'  ·  '+v.label+current;
+}
+function opts(i){
+ return i.versions.filter(v=>!state.channel||v.copy[state.channel]);
+}
+function variant(i,v,detail){
+ const list=opts(i);
+ if(list.length<2)return '';
+ if(detail)return '<div role="group" class="variants" aria-label="选择海报版本">'+list.map(t=>'<button data-key="'+t.key+'" aria-pressed="'+(t===v)+'" title="'+esc(option(i,t))+'">'+t.label+'</button>').join('')+'</div>';
+ const manual=i.timed && v.key!==defaultKey(i,clock);
+ return '<label class="selectbox vers'+(manual?' manual':'')+'">'+esc(label(i,v))+icon('down')+'<select aria-label="'+esc(i.name)+'，切换海报版本">'+list.map(t=>'<option value="'+t.key+'"'+(t===v?' selected':'')+'>'+esc(option(i,t))+'</option>').join('')+'</select></label>';
+}
+function tabs(i,c){
+ const available=Object.keys(channels).filter(k=>canShare(i,k)&&(!state.channel||state.channel===k));
+ return '<div class="tabs" role="group" aria-label="文案渠道">'+available.map(k=>available.length===1?'<span>'+channels[k]+'</span>':'<button data-medium="'+k+'" aria-pressed="'+(k===c)+'">'+channels[k]+'</button>').join('')+'</div>';
+}
+function warning(i,v,detail){
+ if(archived(i,clock))return '<p class="alert">往期素材，转发前请核对时间和价格。</p>';
+ if(!i.timed)return '';
+ if(defaultKey(i,clock)!==v.key)return '<p class="alert">手选版本 · 适用 '+v.slot+'</p>';
+ if(detail)return '<p class="note">当前版本 · '+v.slot+'（北京时间）</p>';
+ return '';
+}
+function actions(i,v,c){
+ const name=i.groups[0]+'_'+i.name+'_'+v.label+'.'+v.pic.split('.').pop();
+ return '<div class="actions"><button class="primary" data-action="copy" aria-label="复制'+channels[c]+'文案">'+icon('copy')+'复制文案</button><a class="secondary" href="'+esc(v.pic)+'" download="'+esc(name)+'" aria-label="保存海报，'+esc(i.name+' '+v.label)+'">'+icon('save')+'保存海报</a></div>';
+}
+function renderCard(i){
+ const {v,c}=target(i),pinned=pins.has(i.id),num=opts(i).length;
+ const src=v.thumb||v.pic;
+ const card=document.createElement('article');
+ card.className='card';card.dataset.id=i.id;
+ const badge=archived(i,clock)?'往期 · '+(i.internal?'仅内部':i.groups[0]):i.internal?'仅限内部':i.groups[0];
+ card.innerHTML='<div class="photo">'+
+   '<button class="preview" data-action="detail" aria-label="预览'+esc(i.name)+'"><img alt="'+esc(i.name+' '+v.label)+'" decoding="async"><span class="zoom">'+icon('expand')+'</span>'+
+   (num>1?'<span class="stack">'+icon('layers')+num+' 张</span>':'')+'</button></div>'+
+   '<button class="bookmark" data-action="pin" aria-label="'+(pinned?'取消收藏':'收藏')+esc(i.name)+'" aria-pressed="'+pinned+'">'+icon('pin')+'</button>'+
+   '<div class="content"><div class="summaryText"><span class="badge'+(i.internal?' private':'')+'">'+badge+'</span>'+
+   '<div class="headline"><h3>'+esc(i.name)+'</h3>'+variant(i,v,false)+'</div>'+
+   tabs(i,c)+'<button class="excerpt" data-action="detail" aria-label="查看全文，'+esc(i.name)+'">'+esc(v.copy[c].replace(/\n+/g,' '))+'</button>'+
+   warning(i,v,false)+'</div>'+actions(i,v,c)+'</div>';
+ const photo=card.querySelector('.photo'),img=photo.querySelector('img');
+ photo.style.setProperty('--cover','url("'+encodeURI(src)+'")');
+ const lazy=()=>{img.src=src;photo.classList.add('loaded')};
+ img.onerror=()=>{if(img.getAttribute('src')!==v.pic){img.src=v.pic;return}img.alt='点此查看原图'};
+ if(!i.timed && observer){observer.observe(photo);photo.load=lazy}else lazy();
+ return card;
+}
+const observer='IntersectionObserver' in window?new IntersectionObserver(entries=>{
+ entries.forEach(x=>{if(x.isIntersecting&&x.target.load){x.target.load();observer.unobserve(x.target)}})
+},{rootMargin:'500px'}):null;
+function render(){
+ if($('siteContent').hidden)return;
+ const q=$('search').value.trim();
+ $('clear').hidden=!$('search').value;
+ $('pageTitle').textContent=pageNames[state.page];
+ $('channel').value=state.channel;
+ $('chanName').textContent=channels[state.channel]||'全部渠道';
+ for(const b of $('views').children)b.setAttribute('aria-pressed',b.dataset.view===state.page);
+ for(const b of $('filters').children)b.setAttribute('aria-pressed',b.textContent===state.group);
+ const items=catalog.filter(i=>matches(i,q));
+ $('heading').textContent=q?'搜索结果':state.group===projects[0]?(state.page==='past'?'历史素材':state.page==='pins'?'收藏素材':'全部素材'):state.group;
+ $('n').textContent=items.length+' 组';
+ const timed=items.some(i=>i.timed&&!archived(i,clock));
+ $('status').innerHTML=state.page==='past'?'仅供参考，注意活动日期':state.page==='pins'?'收藏保存在本浏览器':timed?icon('time')+dates.format(clock)+' · 倒计时自动匹配':'';
+ observer?.disconnect();
+ $('grid').replaceChildren(...items.map(renderCard));
+ $('empty').hidden=!!items.length;
+ if(!items.length){
+   const none=state.page==='pins'&&!pins.size;
+   $('empty').querySelector('h2').textContent=none?'还没有收藏素材':'没有匹配的素材';
+   $('empty').querySelector('p').textContent=none?'点海报右上角的收藏图标，就能在这里快速找到它。':'试试其他关键词，或切换项目和发布渠道。';
+   $('reset').textContent=none?'去素材库看看':'清空筛选';
+ }
+}
+function refill(i){
+ const card=$('grid').querySelector('[data-id="'+i.id+'"]');
+ if(card){
+  const old=card.querySelector('.photo');
+  observer?.unobserve(old);card.replaceWith(renderCard(i));
+ }
+}
+function drawDetail(i){
+ const {v,c}=target(i);
+ const d=$('detail');d.dataset.id=i.id;
+ d.innerHTML='<div class="detailImage"><a href="'+esc(v.pic)+'" target="_blank" rel="noopener" aria-label="放大海报"><img alt="'+esc(i.name+' '+v.label)+'" src="'+esc(v.pic)+'"></a>'+
+  '<a class="openfull" href="'+esc(v.pic)+'" target="_blank" rel="noopener">'+icon('forward')+'查看原图</a></div>'+
+  '<div class="content"><div class="meta">'+(i.internal?'仅限内部 · ':'')+esc(i.groups.join(' / '))+'</div><h2>'+esc(i.name)+'</h2>'+
+  variant(i,v,true)+warning(i,v,true)+tabs(i,c)+
+  '<div class="fullcopy">'+esc(v.copy[c])+'</div>'+(i.tip?'<p class="note">'+esc(i.tip)+'</p>':'')+actions(i,v,c)+'</div>';
+}
+function choose(i,key,ch,source){
+ if(key){
+  const v=i.versions.find(t=>t.key===key);
+  if(!v||state.channel&&!v.copy[state.channel])return;
+  state.choices[i.id]=key;
+  if(!v.copy[state.medium[i.id]])state.medium[i.id]=Object.keys(v.copy)[0];
+ }
+ if(ch && canShare(i,ch))state.medium[i.id]=ch;
+ refill(i);
+ const open=$('viewer').open;
+ if(open)drawDetail(i);
+ const area=open?$('detail'):$('grid').querySelector('[data-id="'+i.id+'"]');
+ const selector=source.tagName==='SELECT'?'select':key?'[data-key="'+key+'"]':'[data-medium="'+ch+'"]';
+ area?.querySelector(selector)?.focus({preventScroll:true});
+}
+async function copyText(value,medium){
  try{await navigator.clipboard.writeText(value)}
  catch{
-  const field=document.createElement('textarea');
-  field.value=value;document.body.append(field);field.select();
-  let ok=false;try{ok=document.execCommand('copy')}catch{}finally{field.remove()}
-  if(!ok){prompt('请手动复制',value);return}
+  const field=document.createElement('textarea');field.value=value;field.setAttribute('readonly','');
+  field.style.cssText='position:fixed;left:0;top:0;opacity:0;font-size:16px';
+  ($('viewer').open?$('viewer'):document.body).appendChild(field);
+  field.focus();field.select();field.setSelectionRange(0,value.length);
+  let ok=false;
+  try{ok=document.execCommand('copy')}catch{}finally{field.remove()}
+  if(!ok){window.prompt('请手动复制以下文案',value);return}
  }
- $('toast').style.display='block';
- setTimeout(()=>$('toast').style.display='none',1600)
+ notify('已复制'+channels[medium]+'文案');
 }
-function render(){let q=$('search').value.trim().toLowerCase();$('filters').innerHTML='';cats.forEach(c=>{let b=document.createElement('button');b.textContent=c;b.className=c===current?'active':'';b.onclick=()=>{current=c;render()};$('filters').append(b)});$('heading').textContent=q?'搜索结果':current;let list=items.filter(i=>match(i,q));$('grid').innerHTML='';if(!list.length){$('grid').textContent='这个分类暂时没有素材，后续可补充。';return}list.forEach(i=>{let el=document.createElement('article');el.className='card';el.innerHTML=`<div class="cover${i.poster?' poster-cover':''}">${i.pics?`<img loading="lazy" src="${i.thumb||i.pics[0]}" alt="${i.label||'素材配图'}" onerror="this.style.display='none';this.parentElement.textContent='配图待上传'">`:i.icon}</div><div class="content"><div class="tag">${i.cat}${archived(i)?' · 往期素材'+(i.internal?' · 仅供内部推荐':''):i.internal?' · 仅供内部推荐':i.channel?' · '+i.channel:i.special?' · 内推专项':''}</div><h3>${i.title}</h3><div class="body">${i.body}</div>${i.tip?`<p><small>${i.tip}</small></p>`:''}<div class="actions"></div></div>`;
-const a=el.querySelector('.actions');
-function addCopy(label,title,body){
- const button=document.createElement('button');button.className='copy';button.textContent=label;
- button.onclick=()=>copyText(title+'\n\n'+body);
- a.append(button);
+function handle(e){
+ const el=e.target.closest('button,a,select');
+ if(!el||el.tagName==='SELECT'&&e.type!=='change')return;
+ const i=dataByID.get(el.closest('[data-id]')?.dataset.id);
+ if(!i)return;
+ const {v,c}=target(i);
+ if(el.dataset.medium||el.dataset.key||e.type==='change'){
+   choose(i,e.type==='change'?el.value:el.dataset.key,el.dataset.medium,el);return;
+ }
+ switch(el.dataset.action){
+  case 'detail':
+   state.current=i;drawDetail(i);$('viewer').showModal();$('viewer').scrollTop=0;break;
+  case 'pin':{
+   const pos=pins.has(i.id);
+   if(pos)pins.delete(i.id);else pins.add(i.id);
+   let persisted=true;
+   try{localStorage.setItem(pinsKey,JSON.stringify([...pins]))}catch{persisted=false}
+   if(state.page==='pins')render();else{el.setAttribute('aria-pressed',!pos);el.setAttribute('aria-label',(pos?'收藏':'取消收藏')+i.name)}
+   notify(pos?'已取消收藏':persisted?'已加入我的收藏':'已收藏，仅本次访问有效');break;
+  }
+  case 'copy':copyText(v.copy[c],c);break;
+ }
 }
-if(archived(i)){
- const note=document.createElement('small');note.textContent='往期素材，使用前请核对日期';a.append(note);
+function reset(page){
+ state.page=page;state.channel='';state.group=projects[0];state.medium={};state.choices={};
+ $('search').value='';clock=Date.now();render();window.scrollTo(0,0);
 }
-{
- addCopy(i.channel==='家长群'?'复制家长群文案':i.parentBody||i.momentBody||i.internal||i.channel==='新东方之家'?'复制之家文案':'复制文案',i.title,i.body);
- if(i.parentBody)addCopy('复制家长群文案',i.parentTitle,i.parentBody);
- if(i.momentBody)addCopy('复制朋友圈文案',i.momentTitle,i.momentBody);
+for(const box of [$('grid'),$('detail')]){
+ box.addEventListener('change',handle);box.addEventListener('click',handle);
 }
-(i.pics||[]).forEach((p,n)=>{let label=i.picLabels?.[n]||('图'+(n+1));let link=document.createElement('a');link.href=p;link.download=p;link.textContent='保存'+label;a.append(link);let preview=document.createElement('a');preview.href=p;preview.target='_blank';preview.rel='noopener';preview.textContent='预览'+label;a.append(preview)});$('grid').append(el)})} $('search').oninput=render;</script><script>(()=>{const gate=document.getElementById('accessGate'),site=document.getElementById('siteContent'),form=document.getElementById('accessForm'),pw=document.getElementById('accessPassword'),err=document.getElementById('accessError'),submit=document.getElementById('accessSubmit');const key='xdf-referral-access-v2';function unlock(){gate.hidden=true;site.hidden=false;render();pw.value='';err.textContent=''}try{if(sessionStorage.getItem(key)==='yes')unlock()}catch{}form.addEventListener('submit',async e=>{e.preventDefault();err.textContent='';submit.disabled=true;try{const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pw.value));const digest=Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');if(digest==='6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b'){try{sessionStorage.setItem(key,'yes')}catch{}unlock()}else{err.textContent='密码不正确，请重新输入。';pw.select()}}catch{err.textContent='无法验证密码，请通过 HTTPS 访问网站。'}finally{submit.disabled=false}});document.getElementById('siteLock').onclick=()=>{try{sessionStorage.removeItem(key)}catch{}site.hidden=true;document.getElementById('grid').replaceChildren();gate.hidden=false;pw.focus()}})();</script></body></html>
+$('viewer').querySelector('.close').onclick=()=>$('viewer').close();
+$('viewer').onclick=e=>{if(e.target===$('viewer'))$('viewer').close()};
+$('viewer').onclose=()=>{state.current=null;$('detail').replaceChildren();$('toast').hidden=true;document.body.appendChild($('toast'))};
+$('views').onclick=e=>{const b=e.target.closest('button');if(b)reset(b.dataset.view)};
+projects.forEach(group=>{
+ const b=document.createElement('button');b.textContent=group;
+ b.onclick=()=>{state.group=group;render()};$('filters').append(b)
+});
+$('reset').onclick=()=>reset(state.page==='pins'&&!pins.size?'active':state.page);
+$('channel').onchange=e=>{state.channel=e.target.value;state.medium={};render()};
+$('search').oninput=render;
+$('clear').onclick=()=>{$('search').value='';render();$('search').focus()};
+document.addEventListener('keydown',e=>{
+ if($('siteContent').hidden || $('viewer').open || e.ctrlKey || e.metaKey || e.altKey)return;
+ if(e.key==='/' && !e.target.matches('select,input,textarea')){
+  e.preventDefault();$('search').focus();$('search').select();
+ }
+});
+$('toTop').onclick=()=>window.scrollTo(0,0);
+window.addEventListener('scroll',()=>{$('toTop').hidden=window.scrollY<680},{passive:true});
+function updateClock(){
+ const now=Date.now();
+ if($('siteContent').hidden)return;
+ const change=catalog.some(i=>archived(i,clock)!==archived(i,now) || i.timed && defaultKey(i,clock)!==defaultKey(i,now));
+ clock=now;
+ if(change){
+  state.choices={};if($('viewer').open)$('viewer').close();
+  render();notify('已按北京时间更新素材');
+ }
+}
+setInterval(updateClock,15000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateClock()});
+window.addEventListener('pageshow',updateClock);
+window.addEventListener('storage',e=>{if(e.key===pinsKey){saved();render()}});
+(function access(){
+ const pw=$('accessPassword'),err=$('accessError'),submit=$('accessSubmit'),gate=$('accessGate'),site=$('siteContent'),key='xdf-referral-access-v2';
+ function unlock(){
+  gate.hidden=true;site.hidden=false;site.querySelector('.art').appendChild(art);
+  saved();reset('active');pw.value='';err.textContent='';
+ }
+ function mask(visible){
+  pw.type=visible?'text':'password';$('reveal').innerHTML=icon(visible?'hide':'eye');$('reveal').setAttribute('aria-label',visible?'隐藏密码':'显示密码');
+ }
+ gate.querySelector('.art').appendChild(art);
+ try{if(sessionStorage.getItem(key)==='yes')unlock()}catch{}
+ $('reveal').onclick=()=>{mask(pw.type==='password');pw.focus()};
+ $('accessForm').onsubmit=async e=>{
+  e.preventDefault();err.textContent='';submit.disabled=true;
+  try{
+   const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pw.value));
+   const digest=Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');
+   if(digest==='6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b'){
+     try{sessionStorage.setItem(key,'yes')}catch{}
+     unlock();
+   }else{err.textContent='密码不正确，请重新输入。';pw.select()}
+  }catch{err.textContent='无法验证密码，请通过 HTTPS 访问网站。'}finally{submit.disabled=false}
+ };
+ $('siteLock').onclick=()=>{
+  try{sessionStorage.removeItem(key)}catch{}
+  site.hidden=true;observer?.disconnect();$('grid').replaceChildren();$('search').value='';$('toast').hidden=true;
+  gate.hidden=false;gate.querySelector('.art').appendChild(art);mask(false);window.scrollTo(0,0);pw.focus();
+ };
+})();
 
+</script>
+</body>
+</html>
