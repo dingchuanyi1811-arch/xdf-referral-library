@@ -1354,7 +1354,7 @@ const catalog=JSON.parse($('catalog').textContent);
 const projects=['全部项目','28考研','27考研','四六级','专转本','大学规划','内推奖励'];
 const channels={home:'新东方之家',parents:'家长群',moments:'朋友圈'};
 const pageNames={active:'内推素材库',pins:'我的收藏',past:'往期素材'};
-const state={page:'active',group:projects[0],channel:'',choices:{},medium:{},current:null};
+const state={page:'active',group:projects[0],channel:'',query:'',choices:{},medium:{},current:null};
 const pinsKey='xdf-nj-pinned-v1';
 let pins=new Set(),timer;
 let clock=Date.now();
@@ -1377,10 +1377,26 @@ function notify(message){
 function canShare(i,c){
  return !c || (!i.internal||c==='home') && i.versions.some(v=>v.copy[c]);
 }
+function queryText(value){
+ return value.trim().toLowerCase().replace(/12[./-](28|29|30|31)(?!\d)/g,'12月$1日')
+ .replace(/([369])\s*h(?![a-z])/g,'$1小时').replace(/([1-4])\s+天/g,'$1天');
+}
+function matchedSlot(i,query){
+ if(!i.timed||!query)return null;
+ const q=normalize(query);
+ const count=q.match(/(?:^|[^\d])([369])小时/);
+ const days=q.match(/(?:^|[^\d])([1-4])天/);
+ const date=q.match(/12月(28|29|30|31)/);
+ const stamp=q.match(/(15|18|21)(?:[:：]00|点)/);
+ const requested=count?'h'+count[1]:stamp?'h'+(24-Number(stamp[1])):days?'d'+days[1]:date?'d'+(32-Number(date[1])):/今晚截止|最后一天/.test(q)?'d1':'';
+ if(!requested)return null;
+ return i.versions.find(v=>v.key===requested)||false;
+}
+
 function target(i){
  const list=i.versions;
  const ch=state.channel||state.medium[i.id];
- const key=state.choices[i.id]||defaultKey(i,clock);
+ const key=state.choices[i.id]||matchedSlot(i,state.query)?.key||defaultKey(i,clock);
  const v=list.find(v=>v.key===key && (!ch||v.copy[ch])) || list.find(v=>v.copy[ch]) || list[0];
  const c=ch && v.copy[ch]?ch:Object.keys(v.copy)[0];
  return {v,c};
@@ -1390,10 +1406,12 @@ function matches(i,q){
  if(state.group!==projects[0] && !i.groups.includes(state.group))return false;
  if(!canShare(i,state.channel))return false;
  if(!q)return true;
+ const requested=matchedSlot(i,q);if(requested===false)return false;
  const fields=[i.name,...i.groups,i.tags,i.internal?'仅供内部推荐':'',i.tip];
  for(const v of i.versions){
-  if(state.channel&&!v.copy[state.channel]) continue;
-  fields.push(v.label,v.slot);
+  if(state.channel&&!v.copy[state.channel] || requested && v!==requested) continue;
+  fields.push(v.label,v.slot,v.slot?.replace(':00','点'),v.slot?.replace(':','：'));
+  if(i.timed)fields.push(v.key==='d1'?'最后一天 1天 倒计时1天 今晚截止':'倒计时'+v.label);
   for(const [c,str] of Object.entries(v.copy))if(!state.channel || state.channel===c)fields.push(channels[c],str);
  }
  const hay=normalize(fields.join(' '));
@@ -1424,7 +1442,7 @@ function tabs(i,c){
 function warning(i,v,detail){
  if(archived(i,clock))return '<p class="alert">往期素材，转发前请核对时间和价格。</p>';
  if(!i.timed)return '';
- if(defaultKey(i,clock)!==v.key)return '<p class="alert">手选版本 · 适用 '+v.slot+'</p>';
+ if(defaultKey(i,clock)!==v.key)return '<p class="alert">'+(!state.choices[i.id] && matchedSlot(i,state.query)?'搜索匹配':'手选版本')+' · 适用 '+v.slot+'</p>';
  if(detail)return '<p class="note">当前版本 · '+v.slot+'（北京时间）</p>';
  return '';
 }
@@ -1458,7 +1476,8 @@ const observer='IntersectionObserver' in window?new IntersectionObserver(entries
 },{rootMargin:'500px'}):null;
 function render(){
  if($('siteContent').hidden)return;
- const q=$('search').value.trim();
+ const q=queryText($('search').value);
+ if(q!==state.query){state.query=q;state.choices={}}
  $('clear').hidden=!$('search').value;
  $('pageTitle').textContent=pageNames[state.page];
  $('channel').value=state.channel;
