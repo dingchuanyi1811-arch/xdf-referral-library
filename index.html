@@ -26,17 +26,20 @@ input:focus,select:focus{outline:none}
 .primary{background:var(--green);color:#fff}
 .secondary{background:white;box-shadow:0 0 0 1px #dbe7e1 inset;color:#20453a}
 @media(hover:hover){.primary:hover{background:#00674d;box-shadow:0 3px 6px #00432c18}.secondary:hover,.plain:hover,.channel:hover{color:var(--green);background:#eff8f3}}
-.brand{display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:.02em;font-size:19px;white-space:nowrap}
-.brand>svg{width:35px;height:35px;flex-shrink:0}
-.brand span{border-left:1px solid #a1b5ac88;padding-left:15px;margin-left:5px;font-size:14px;line-height:1.2;font-weight:500;color:#546c62}
+.brand{min-width:0}
+.brand img{display:block;width:100%;height:auto}
+.top .brand{flex:0 1 414px;margin-left:-12px}
+.top nav,.top #siteLock{flex:none}
 .art>svg{display:block;width:100%;height:auto}
 #accessGate{min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:28px 18px 6px;background:radial-gradient(ellipse at 0 8%,#ddf3e9 0,transparent 55%),radial-gradient(ellipse at 89% 90%,#e2f3ec 0,transparent 60%),#f5f8f6}
 .welcome{width:min(896px,100%);display:grid;grid-template-columns:1fr 1fr;border-radius:26px;background:#fff;box-shadow:0 30px 85px -18px #1644371d,0 3px 12px #16443707;overflow:hidden}
 .splash,.banner{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(112deg,#e4f6ed 6%,#d0f1e3 76%,#c0ebdb)}
 .splash:before,.banner:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(circle,#24967125 1px,transparent 1.3px) center/16px 16px;mask-image:linear-gradient(115deg,transparent 13%,black 80%,transparent)}
 .splash:after,.banner:after{content:"";position:absolute;border-radius:50%;z-index:-2;box-shadow:0 0 0 42px #ffffff30,0 0 0 96px #ffffff27;border:1px solid #ffffffb0;right:-20%;bottom:-68%;width:95%;aspect-ratio:1}
-.splash{padding:40px 0;display:flex;flex-direction:column;align-items:center;gap:29px}
-.splash .brand{align-self:flex-start;margin-left:9%}
+.splash{padding:32px 0 40px;display:flex;flex-direction:column;align-items:center;gap:18px;background:radial-gradient(ellipse at 54% 80%,#36b89077,transparent 65%),linear-gradient(143deg,#00564b,#00735c 59%,#05946b)}
+.splash:before{background:radial-gradient(circle,#d1ffec38 1px,transparent 1.35px) center/16px 16px}
+.splash:after{border-color:#ffffff47;box-shadow:0 0 0 42px #ffffff0b,0 0 0 96px #ffffff09}
+.splash .brand{width:94%;max-width:410px;flex:none;position:relative;z-index:1}
 .splash .art{width:94%;margin:auto}
 .entry{min-height:435px;padding:48px clamp(32px,5vw,58px);display:grid;align-items:center}
 .entry h1{font-size:32px;letter-spacing:.015em}
@@ -158,28 +161,28 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.photo{height:260px}.content{padding:18px}.headline h3{font-size:18px}
  .banner{height:165px}.banner .art{width:283px}.hero-text h1{font-size:31px}.hero-text{width:56%}
  #views{gap:18px}.filterbar{gap:6px}#filters button{font-size:14px;padding:0 10px}#filters{gap:2px}
- .entry{min-height:392px}.intro{font-size:13px}.splash{padding:32px 0}.splash .brand{margin-left:8%}
+ .entry{min-height:392px}.intro{font-size:13px}.splash{padding:26px 0}.top{gap:18px}
 }
 @media(max-width:760px){
- .top{gap:15px}.brand span{display:none}#views{gap:16px}#siteLock:before{display:none}
+ .top{gap:15px}.top .brand{margin-left:-8px}#views{gap:16px}#siteLock:before{display:none}
  #views button{font-size:14px;gap:5px}.photo{height:243px}.headline h3{font-size:16px}.grid{gap:14px}.content{padding:14px}
  .filterbar{flex-wrap:wrap;gap:12px;padding-bottom:12px}#filters{gap:5px}#filters button{padding:0 12px}
  .hero-text{width:59%}.banner .art{width:40%;right:1.5%;bottom:7%}
  .searchbox{height:44px;margin-top:15px}.searchbox input{font-size:14px}.searchbox kbd{display:none}
- .entry{padding:28px}.intro{margin-bottom:22px}.splash .brand span{display:inline}
+ .entry{padding:28px}.intro{margin-bottom:22px}
  .actions{gap:7px}.tabs{gap:12px}.summary{min-height:60px}
  #detail .content{padding:35px 18px 10px}#detail h2{font-size:20px}
 }
 @media(max-width:660px){
  .wrap{width:calc(100% - 32px)}html{scroll-padding-top:96px}
  .welcome{max-width:415px;grid-template-columns:1fr;border-radius:21px}
- .splash{height:203px;gap:0;padding:20px 0 8px}.splash .art{width:245px;position:absolute;bottom:4px}
- .splash .brand{margin-left:23px}.splash .brand span,.brand span{font-size:12px;display:inline;margin-left:3px;padding-left:11px}
+ .splash{height:212px;gap:0;padding:13px 0 8px}.splash .art{width:245px;position:absolute;bottom:4px}
+ .splash .brand{width:96%;max-width:378px}
  .entry{min-height:0;padding:27px 26px 30px}.entry h1{font-size:26px}.intro{margin:7px 0 22px;font-size:13px}#accessError{min-height:27px}
  .password input,.searchbox input{font-size:16px}.password input::placeholder,.searchbox input::placeholder{font-size:14px}
  .gate-note{font-size:11px;margin-top:19px}
- .top{height:auto;display:grid;grid-template-columns:auto auto;gap:0;padding-top:10px}
- .brand{font-size:17px;gap:8px}.brand>svg{width:30px;height:30px}
+ .top{height:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;padding-top:7px}
+ .top .brand{width:100%;max-width:375px;margin-left:-8px}
  #views{margin:1px 0 0;grid-row:2;grid-column:1/-1;gap:0;justify-content:space-between;padding:0 3px}
  #views button{font-size:14px;height:44px;gap:6px}
  #siteLock{justify-self:end;font-size:13px;padding:0 4px;gap:5px}
@@ -222,7 +225,7 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
 @media(max-width:365px){.variants:has(button:nth-child(6)) button{flex-basis:22%}}
 @media(max-width:380px){
  .wrap{width:calc(100% - 22px)}.channel{font-size:12px}.card{padding:10px;gap:9px}.tabs{gap:7px;font-size:11.5px}
- .card .headline h3{font-size:15px}.excerpt{font-size:12.5px}.brand span{padding-left:8px}#filters button{font-size:12px}
+ .card .headline h3{font-size:15px}.excerpt{font-size:12.5px}#filters button{font-size:12px}
  #status .ico{display:none}#status{font-size:10px}.banner .art{width:131px;top:3px}#views button{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
@@ -237,12 +240,6 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
-<symbol viewBox="0 0 40 40" id="mark">
- <rect width="40" height="40" fill="#00785b" rx="12"/>
- <path fill="#c7f6de" d="M6.5 10.8q6.5.2 12.5 5.2v16Q13 28 6.5 27.5Z"/>
- <path fill="#fff" d="M33.5 10.8Q27 11 21 16v16q6-4 12.5-4.5Z"/>
- <path fill="#ffe486" d="M20 3q.9 5.3 6 6-5 .5-6 5-1-4.5-6-5 5-1 6-6"/>
-</symbol>
 <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4c3-.4 6 .3 9 2.4C15 4.3 18 3.6 21 4v15c-3-.3-6 .3-9 2-3-1.7-6-2.3-9-2V4Z"/><path d="M12 6v14"/></symbol>
 <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.7L5 21Z"/></symbol>
@@ -370,7 +367,7 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
 <section id="accessGate" aria-labelledby="gateHead">
  <div class="welcome">
   <div class="splash">
-   <div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>新东方大学江苏省域</div>
+   <div class="brand"><img src="xdf-jiangsu-white.webp" width="2048" height="263" alt="新东方 大学生学习与发展中心｜江苏省域" fetchpriority="high"></div>
    <div class="art"></div>
   </div>
   <div class="entry">
@@ -390,7 +387,7 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
 <div id="siteContent" hidden>
  <header>
   <div class="wrap top">
-   <div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>新东方大学江苏省域</div>
+   <div class="brand"><img src="xdf-jiangsu-green.webp" width="2048" height="263" alt="新东方 大学生学习与发展中心｜江苏省域" fetchpriority="high"></div>
    <nav id="views" aria-label="素材范围">
     <button data-view="active" aria-pressed="true"><svg class="ico use-grid" aria-hidden="true"><use href="#i-grid"/></svg>素材库</button>
     <button data-view="pins" aria-pressed="false"><svg class="ico use-pin" aria-hidden="true"><use href="#i-pin"/></svg>我的收藏</button>
