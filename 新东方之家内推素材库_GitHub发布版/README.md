@@ -1,4 +1,4 @@
-# 新东方之家内推素材库
+# 新东方大学江苏省域 内推内续素材库
 
 静态网站，无需安装依赖。将目录内所有文件上传至 GitHub 仓库根目录。在 Settings → Pages → Build and deployment → Deploy from a branch 中选择 main 与 /(root)，保存。部署成功后在 Pages 页面查看网址。
 

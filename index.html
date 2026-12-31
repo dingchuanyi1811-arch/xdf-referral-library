@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f6f8f7">
-<title>新东方之家内推素材库 · 南京中心</title>
+<title>新东方大学江苏省域 内推内续素材库</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23007658'/%3E%3Cpath fill='white' d='M6 11L19 16V32L6 27M34 11L21 16V32L34 27'/%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}
@@ -185,7 +185,7 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
  #siteLock{justify-self:end;font-size:13px;padding:0 4px;gap:5px}
  .banner{height:138px;border-radius:16px;margin:14px 0;align-items:flex-end;padding:0 16px 14px}
  .banner .art{width:149px;bottom:auto;top:-1px;right:3px}.hero-text{width:100%;padding:0}
- .hero-text h1{font-size:24px}.hero-text h1:before{height:6px}
+ .hero-text h1{font-size:clamp(18px,5.95vw,24px)}.hero-text h1:before{height:6px}
  .searchbox{margin-top:16px;height:43px;max-width:none;padding-left:12px;border-radius:10px;gap:8px}
  .filterbar{border:none;display:block;padding:0;position:relative}
  #filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
@@ -370,12 +370,12 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
 <section id="accessGate" aria-labelledby="gateHead">
  <div class="welcome">
   <div class="splash">
-   <div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>新东方之家<span>南京中心</span></div>
+   <div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>新东方大学江苏省域</div>
    <div class="art"></div>
   </div>
   <div class="entry">
    <form id="accessForm">
-    <h1 id="gateHead">内推素材库</h1>
+    <h1 id="gateHead">内推内续素材库</h1>
     <p class="intro">输入访问密码，查看项目海报和配套文案。</p>
     <label for="accessPassword">访问密码</label>
     <div class="password"><svg class="ico use-lock" aria-hidden="true"><use href="#i-lock"/></svg><input id="accessPassword" type="password" autocomplete="current-password" placeholder="请输入密码" required><button type="button" class="plain" aria-label="显示密码" id="reveal"><svg class="ico use-eye" aria-hidden="true"><use href="#i-eye"/></svg></button></div>
@@ -385,12 +385,12 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
    </form>
   </div>
  </div>
- <div class="gate-note">南京新东方大学生学习与发展中心　·　内部使用</div>
+ <div class="gate-note">新东方大学江苏省域 内推内续素材库　·　内部使用</div>
 </section>
 <div id="siteContent" hidden>
  <header>
   <div class="wrap top">
-   <div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>新东方之家<span>南京中心</span></div>
+   <div class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>新东方大学江苏省域</div>
    <nav id="views" aria-label="素材范围">
     <button data-view="active" aria-pressed="true"><svg class="ico use-grid" aria-hidden="true"><use href="#i-grid"/></svg>素材库</button>
     <button data-view="pins" aria-pressed="false"><svg class="ico use-pin" aria-hidden="true"><use href="#i-pin"/></svg>我的收藏</button>
@@ -402,7 +402,7 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
  <main class="wrap">
   <div class="banner">
    <div class="hero-text">
-    <h1 id="pageTitle">内推素材库</h1>
+    <h1 id="pageTitle">内推内续素材库</h1>
     <div class="searchbox"><svg class="ico use-search" aria-hidden="true"><use href="#i-search"/></svg><input id="search" type="search" placeholder="搜索项目、班型或文案关键词" aria-label="搜索素材" autocomplete="off"><kbd>/</kbd><button class="plain" id="clear" aria-label="清除搜索" hidden><svg class="ico use-x" aria-hidden="true"><use href="#i-x"/></svg></button></div>
    </div>
    <div class="art" aria-hidden="true"></div>
@@ -416,7 +416,7 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
   <section id="empty" hidden><svg class="ico use-search" aria-hidden="true"><use href="#i-search"/></svg><h2></h2><p></p><button class="secondary" id="reset">查看全部素材</button></section>
  </main>
  <button id="toTop" hidden aria-label="回到顶部"><svg class="ico use-back" aria-hidden="true"><use href="#i-back"/></svg></button>
- <footer class="wrap">新东方之家内推素材库 · 南京中心<div>仅供内部使用，转发前请核对渠道和活动时间。</div></footer>
+ <footer class="wrap">新东方大学江苏省域 内推内续素材库<div>仅供内部使用，转发前请核对渠道和活动时间。</div></footer>
 </div>
 <dialog id="viewer" aria-label="素材详情"><button class="close plain" aria-label="关闭详情"><svg class="ico use-x" aria-hidden="true"><use href="#i-x"/></svg></button><div id="detail"></div></dialog>
 <div id="toast" role="status" aria-live="polite" hidden></div>
@@ -1921,7 +1921,7 @@ const $=id=>document.getElementById(id);
 const catalog=JSON.parse($('catalog').textContent);
 const projects=['全部项目','28考研','27考研','四六级','专转本','大学规划','内推奖励'];
 const channels={home:'新东方之家',parents:'家长群',moments:'朋友圈'};
-const pageNames={active:'内推素材库',pins:'我的收藏',past:'往期素材'};
+const pageNames={active:'内推内续素材库',pins:'我的收藏',past:'往期素材'};
 const state={page:'active',group:projects[0],channel:'',query:'',choices:{},medium:{},current:null};
 const pinsKey='xdf-nj-pinned-v1';
 let pins=new Set(),timer;
