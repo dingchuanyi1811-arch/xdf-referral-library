@@ -190,11 +190,11 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
  .banner .art{width:149px;bottom:auto;top:-1px;right:3px}.hero-text{width:100%;padding:0}
  .hero-text h1{font-size:clamp(18px,5.95vw,24px)}.hero-text h1:before{height:6px}
  .searchbox{margin-top:16px;height:43px;max-width:none;padding-left:12px;border-radius:10px;gap:8px}
- .filterbar{border:none;display:block;padding:0;position:relative}
- #filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ .filterbar{border:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:0;position:relative}
+ #filters{display:contents}
  #filters button,.channel{font-size:13px;background:#fff;box-shadow:inset 0 0 0 1px #e2e9e6;padding:0 2px;height:35px;border-radius:9px;color:#41534c}
  #filters button[aria-pressed=true]{box-shadow:none}
- .channel{position:absolute;bottom:0;right:0;width:calc(25% - 5.25px);border:none;gap:2px;justify-content:center;font-weight:550}
+ .channel{min-width:0;border:none;gap:2px;justify-content:center;font-weight:550}
  .channel .ico:first-child{display:none}.channel .ico:last-of-type{width:12px}
  .summary{gap:7px;min-height:57px}.summary h2{font-size:17px}#n{font-size:12px}
  #status{font-size:11px;gap:4px}.grid{grid-template-columns:minmax(0,1fr);gap:16px}
@@ -406,7 +406,7 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
   </div>
   <div class="filterbar">
    <div id="filters" role="group" aria-label="项目筛选"></div>
-   <label class="selectbox channel"><svg class="ico use-filter" aria-hidden="true"><use href="#i-filter"/></svg><span id="chanName">全部渠道</span><svg class="ico use-down" aria-hidden="true"><use href="#i-down"/></svg><select id="channel" aria-label="发布渠道"><option value="">全部渠道</option><option value="home">新东方之家</option><option value="parents">家长群</option><option value="moments">朋友圈</option></select></label>
+   <label class="selectbox channel"><svg class="ico use-filter" aria-hidden="true"><use href="#i-filter"/></svg><span id="chanName">全部渠道</span><svg class="ico use-down" aria-hidden="true"><use href="#i-down"/></svg><select id="channel" aria-label="发布渠道"><option value="">全部渠道</option><option value="home">新东方之家</option><option value="parents">家长群</option><option value="moments">朋友圈</option><option value="dm">微信私聊</option></select></label>
   </div>
   <div class="summary"><h2 id="heading">全部素材</h2><span id="n" aria-live="polite"></span><div id="status"></div></div>
   <div class="grid" id="grid"></div>
@@ -419,6 +419,28 @@ dialog::backdrop{background:#08231e96;backdrop-filter:blur(4px)}
 <div id="toast" role="status" aria-live="polite" hidden></div>
 <script id="catalog" type="application/json">
 [
+ {
+  "id": "referral-thanks-20270101",
+  "date": "2027-01-01",
+  "name": "1月1日｜元旦答谢",
+  "groups": [
+   "内推答谢"
+  ],
+  "tags": "2027年 元旦答谢 新年祝福 元旦快乐 感谢每一次信任 感恩一路有你 内推伙伴 推荐老师 一对一 私发 1月1日 1.1",
+  "tip": "适合单独发给推荐过学员的老师。可以在开头加上对方的称呼，再提一句您记得的帮助。",
+  "until": "2027-01-02T00:00:00+08:00",
+  "versions": [
+   {
+    "key": "p0",
+    "label": "感谢每一次信任，感恩一路有你",
+    "pic": "thanks-20270101.png",
+    "thumb": "thanks-20270101.preview.webp",
+    "copy": {
+     "dm": "元旦快乐！🎉\n过去这一年，谢谢您一直惦记着我们。遇到需要帮助的同学，您总愿意帮忙牵线，这份信任我一直记在心里。\n新的一年，祝您和家人平安健康，日子里常有小惊喜！"
+    }
+   }
+  ]
+ },
  {
   "id": "zsb-nj-ny-202701",
   "date": "2027-01-01",
@@ -1964,8 +1986,8 @@ const $=id=>document.getElementById(id);
 // 统一按素材日期倒序排列，同日保留录入顺序。筛选与收藏沿用相同顺序。
 const catalog=JSON.parse($('catalog').textContent)
  .sort((a,b)=>(b.date||'').localeCompare(a.date||''));
-const projects=['全部项目','28考研','27考研','四六级','专转本','大学规划','内推奖励'];
-const channels={home:'新东方之家',parents:'家长群',moments:'朋友圈'};
+const projects=['全部项目','28考研','27考研','四六级','专转本','大学规划','内推奖励','内推答谢'];
+const channels={home:'新东方之家',parents:'家长群',moments:'朋友圈',dm:'微信私聊'};
 const pageNames={active:'内推内续素材库',pins:'我的收藏',past:'往期素材'};
 const state={page:'active',group:projects[0],channel:'',query:'',choices:{},medium:{},current:null};
 const pinsKey='xdf-nj-pinned-v1';
